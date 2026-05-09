@@ -1,0 +1,92 @@
+[
+  {
+    "screenId": "c9e3733cf2aa4ff7a8c9e04abe11c1c8",
+    "title": "Storage Error State",
+    "componentName": "StorageErrorState",
+    "file": "src/screens/StorageErrorState.tsx",
+    "buttons": 5,
+    "inputs": 1,
+    "links": 6
+  },
+  {
+    "screenId": "ec62555637eb4dfea11cfecbc0a6c5a2",
+    "title": "Filtered Overview",
+    "componentName": "FilteredOverview",
+    "file": "src/screens/FilteredOverview.tsx",
+    "buttons": 11,
+    "inputs": 1,
+    "links": 0
+  },
+  {
+    "screenId": "e971edb897574ca8819df88d02e95b69",
+    "title": "Equipment Status",
+    "componentName": "EquipmentStatus",
+    "file": "src/screens/EquipmentStatus.tsx",
+    "buttons": 11,
+    "inputs": 1,
+    "links": 6
+  },
+  {
+    "screenId": "0b52584bb92b452e972d7bbefa1d6187",
+    "title": "Profile/Account",
+    "componentName": "Profileaccount",
+    "file": "src/screens/Profileaccount.tsx",
+    "buttons": 3,
+    "inputs": 3,
+    "links": 6
+  },
+  {
+    "screenId": "4f57a59c65d947d7811210a04daeb71b",
+    "title": "Polished Responsive UI Showcase",
+    "componentName": "PolishedResponsiveUiShowcase",
+    "file": "src/screens/PolishedResponsiveUiShowcase.tsx",
+    "buttons": 3,
+    "inputs": 3,
+    "links": 6
+  },
+  {
+    "screenId": "ece6d64aa8aa4b799c522608116e7b08",
+    "title": "Empty State",
+    "componentName": "EmptyState",
+    "file": "src/screens/EmptyState.tsx",
+    "buttons": 2,
+    "inputs": 1,
+    "links": 6
+  },
+  {
+    "screenId": "8e8c821b41f445c6bc4b42642624d05b",
+    "title": "Maintenance Log",
+    "componentName": "MaintenanceLog",
+    "file": "src/screens/MaintenanceLog.tsx",
+    "buttons": 12,
+    "inputs": 3,
+    "links": 0
+  },
+  {
+    "screenId": "40c38d1aab22466dbbf1dd81463ef584",
+    "title": "Settings",
+    "componentName": "Settings",
+    "file": "src/screens/Settings.tsx",
+    "buttons": 10,
+    "inputs": 6,
+    "links": 6
+  },
+  {
+    "screenId": "9fcb216af695499192d34060a834ae8a",
+    "title": "Greenhouse Ops Data",
+    "componentName": "GreenhouseOpsData",
+    "file": "src/screens/GreenhouseOpsData.tsx",
+    "buttons": 12,
+    "inputs": 5,
+    "links": 6
+  },
+  {
+    "screenId": "f3a6fa252912428193a1887eeeb7d7a2",
+    "title": "Task Board",
+    "componentName": "TaskBoard",
+    "file": "src/screens/TaskBoard.tsx",
+    "buttons": 9,
+    "inputs": 1,
+    "links": 6
+  }
+]
