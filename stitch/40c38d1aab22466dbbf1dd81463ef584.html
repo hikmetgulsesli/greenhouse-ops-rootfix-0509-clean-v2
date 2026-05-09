@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BioControl Console - Settings</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-fill {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#360f00",
+                        "primary-fixed": "#dbe1ff",
+                        "tertiary-container": "#bc4800",
+                        "on-primary-container": "#eeefff",
+                        "error-container": "#93000a",
+                        "on-tertiary-container": "#ffede6",
+                        "primary": "#b4c5ff",
+                        "secondary": "#b9c7df",
+                        "background": "#11131b",
+                        "on-primary": "#002a78",
+                        "error": "#ffb4ab",
+                        "on-surface-variant": "#c3c6d7",
+                        "surface-bright": "#373942",
+                        "on-secondary-fixed-variant": "#3a485b",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "on-error": "#690005",
+                        "inverse-surface": "#e1e2ed",
+                        "tertiary": "#ffb596",
+                        "inverse-primary": "#0053db",
+                        "on-background": "#e1e2ed",
+                        "on-error-container": "#ffdad6",
+                        "surface-variant": "#32343d",
+                        "on-secondary": "#233144",
+                        "surface-container-low": "#191b23",
+                        "on-tertiary": "#581e00",
+                        "inverse-on-surface": "#2e3039",
+                        "outline": "#8d90a0",
+                        "tertiary-fixed-dim": "#ffb596",
+                        "surface-tint": "#b4c5ff",
+                        "on-surface": "#e1e2ed",
+                        "surface-container-highest": "#32343d",
+                        "secondary-fixed-dim": "#b9c7df",
+                        "primary-container": "#2563eb",
+                        "surface-container-high": "#282a32",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "on-primary-fixed": "#00174b",
+                        "on-secondary-fixed": "#0d1c2e",
+                        "tertiary-fixed": "#ffdbcd",
+                        "surface-container": "#1d1f27",
+                        "surface": "#11131b",
+                        "outline-variant": "#434655",
+                        "on-secondary-container": "#abb9d1",
+                        "surface-container-lowest": "#0c0e16",
+                        "surface-dim": "#11131b",
+                        "secondary-container": "#3c4a5e",
+                        "on-tertiary-fixed-variant": "#7d2d00",
+                        "secondary-fixed": "#d5e3fc"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "unit": "4px",
+                        "md": "16px",
+                        "xs": "4px",
+                        "container-margin": "24px",
+                        "lg": "24px",
+                        "gutter": "16px",
+                        "sm": "8px"
+                    },
+                    "fontFamily": {
+                        "body-sm": ["Inter", "sans-serif"],
+                        "label-md": ["Inter", "sans-serif"],
+                        "h1": ["Inter", "sans-serif"],
+                        "h2": ["Inter", "sans-serif"],
+                        "body-lg": ["Inter", "sans-serif"],
+                        "display": ["Inter", "sans-serif"],
+                        "mono-data": ["JetBrains Mono", "monospace"],
+                        "body-md": ["Inter", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "h1": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "h2": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "mono-data": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md flex min-h-screen overflow-x-hidden">
+<!-- Shared Component: SideNavBar -->
+<nav class="hidden md:flex fixed left-0 top-0 h-screen w-64 flex-col p-md z-50 bg-surface-container-low dark:bg-surface-container-low border-r border-outline-variant flat no shadows">
+<!-- Header -->
+<div class="flex items-center gap-md mb-xl px-sm">
+<div class="w-8 h-8 rounded-DEFAULT bg-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-fill text-on-primary-container" style="font-size: 20px;">compost</span>
+</div>
+<div class="flex flex-col">
+<span class="font-h1 text-h1 font-black text-primary tracking-tight">BioControl</span>
+<span class="font-label-md text-label-md text-on-surface-variant">V2.4 Active</span>
+</div>
+</div>
+<!-- Navigation Links -->
+<ul class="flex flex-col gap-xs flex-1">
+<!-- Overview (Inactive) -->
+<li>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant font-medium hover:bg-surface-container-highest transition-all scale-98 active:scale-95 duration-100 cursor-pointer" href="#">
+<span class="material-symbols-outlined text-[20px]">dashboard</span>
+<span class="font-label-md text-label-md">Overview</span>
+</a>
+</li>
+<!-- Task Board (Inactive) -->
+<li>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant font-medium hover:bg-surface-container-highest transition-all scale-98 active:scale-95 duration-100 cursor-pointer" href="#">
+<span class="material-symbols-outlined text-[20px]">assignment</span>
+<span class="font-label-md text-label-md">Task Board</span>
+</a>
+</li>
+<!-- Equipment (Inactive) -->
+<li>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant font-medium hover:bg-surface-container-highest transition-all scale-98 active:scale-95 duration-100 cursor-pointer" href="#">
+<span class="material-symbols-outlined text-[20px]">precision_manufacturing</span>
+<span class="font-label-md text-label-md">Equipment</span>
+</a>
+</li>
+<!-- Maintenance Log (Inactive) -->
+<li>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant font-medium hover:bg-surface-container-highest transition-all scale-98 active:scale-95 duration-100 cursor-pointer" href="#">
+<span class="material-symbols-outlined text-[20px]">history</span>
+<span class="font-label-md text-label-md">Maintenance Log</span>
+</a>
+</li>
+<!-- Settings (ACTIVE) -->
+<li>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-primary bg-secondary-container dark:bg-secondary-container font-bold hover:bg-surface-container-highest transition-all scale-98 active:scale-95 duration-100 cursor-pointer" href="#">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+<span class="font-label-md text-label-md">Settings</span>
+</a>
+</li>
+<!-- Profile (Inactive) -->
+<li class="mt-auto">
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant font-medium hover:bg-surface-container-highest transition-all scale-98 active:scale-95 duration-100 cursor-pointer" href="#">
+<span class="material-symbols-outlined text-[20px]">account_circle</span>
+<span class="font-label-md text-label-md">Profile</span>
+</a>
+</li>
+</ul>
+</nav>
+<!-- Main Content Wrapper -->
+<div class="flex-1 md:ml-64 flex flex-col min-h-screen">
+<!-- Shared Component: TopNavBar -->
+<header class="flex justify-between items-center w-full px-lg h-16 sticky top-0 z-40 bg-surface dark:bg-surface border-b border-outline-variant flat no shadows">
+<!-- Left Side: Brand/Search -->
+<div class="flex items-center gap-lg">
+<span class="font-h2 text-h2 text-primary tracking-tight">BioControl Console</span>
+<div class="hidden lg:flex items-center bg-surface-container border border-outline-variant rounded-DEFAULT px-md py-sm h-10 w-64 focus-within:border-primary transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant mr-sm text-[18px]">search</span>
+<input class="bg-transparent border-none outline-none text-on-surface font-body-sm text-body-sm w-full placeholder-on-surface-variant/50 focus:ring-0 p-0" placeholder="Search telemetry..." type="text"/>
+</div>
+</div>
+<!-- Right Side: Actions & Profile -->
+<div class="flex items-center gap-sm">
+<!-- Notifications -->
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-variant transition-colors cursor-pointer active:opacity-80 relative">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-error rounded-full"></span>
+</button>
+<!-- Help -->
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-variant transition-colors cursor-pointer active:opacity-80">
+<span class="material-symbols-outlined">help</span>
+</button>
+<!-- Apps -->
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-variant transition-colors cursor-pointer active:opacity-80">
+<span class="material-symbols-outlined">apps</span>
+</button>
+<!-- Profile Image -->
+<div class="ml-sm w-8 h-8 rounded-full bg-surface-container-high border border-outline-variant overflow-hidden cursor-pointer shrink-0">
+<img alt="Operator Profile" class="w-full h-full object-cover" data-alt="A close-up, dimly lit portrait of a serious male professional looking slightly off-camera, wearing a dark technical jacket. The lighting is cool and desaturated, fitting a high-tech, utilitarian environment. The background is a blurred dark slate grey." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDilC8YzlEcc8_wAUFi-Qdl7OYQc1PDXDOVKSoF8UEX9Qaw70TqaV69lsviQRjEFBHu7sa3xZ59E3D8gB1gVw1puO-ueXY0PSudPF7z3g3dIpRi_wp_8UyiH7VVhXBKJYN2HlGaorWU4qrx1hOBYmiT-SlVivZC-NF4xZAwwDjgjNDq0BSrtUjaCyK-04SwJD6MH354EWi_TCuaIDxbfI_QH39mFVP07EvgoXs_oGFdoReT_Q-j1fJstDDvO18jgZqQlgTo0QRPmcY"/>
+</div>
+</div>
+</header>
+<!-- Canvas Area -->
+<main class="flex-1 p-container-margin w-full max-w-[1200px] mx-auto flex flex-col gap-lg">
+<!-- Page Header -->
+<div class="flex flex-col gap-xs mb-md">
+<h1 class="font-display text-display text-on-surface tracking-tight">System Configuration</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Manage global operational parameters, notification thresholds, and external integration endpoints for the BioControl ecosystem.</p>
+</div>
+<!-- Custom Tabs (Settings specific) -->
+<div class="flex items-center border-b border-outline-variant w-full gap-lg px-sm">
+<!-- Active Tab -->
+<button class="pb-sm border-b-2 border-primary text-primary font-label-md text-label-md uppercase tracking-wider relative top-[1px]">
+                    General
+                </button>
+<!-- Inactive Tabs -->
+<button class="pb-sm border-b-2 border-transparent text-on-surface-variant hover:text-on-surface transition-colors font-label-md text-label-md uppercase tracking-wider">
+                    Notifications
+                </button>
+<button class="pb-sm border-b-2 border-transparent text-on-surface-variant hover:text-on-surface transition-colors font-label-md text-label-md uppercase tracking-wider">
+                    Storage
+                </button>
+<button class="pb-sm border-b-2 border-transparent text-on-surface-variant hover:text-on-surface transition-colors font-label-md text-label-md uppercase tracking-wider">
+                    System Integration
+                </button>
+</div>
+<!-- Bento Grid Settings Area -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-lg mt-sm">
+<!-- Left Column (Wider for primary settings) -->
+<div class="lg:col-span-8 flex flex-col gap-lg">
+<!-- Card 1: Operational Modes -->
+<section class="bg-surface-container border border-outline-variant rounded-xl flex flex-col overflow-hidden">
+<div class="px-lg py-md border-b border-outline-variant bg-surface-container-low flex justify-between items-center">
+<h2 class="font-h2 text-h2 text-on-surface">Climate Operational Modes</h2>
+<span class="font-mono-data text-mono-data text-on-surface-variant bg-surface px-sm py-xs rounded-DEFAULT border border-outline-variant">ZONE_ALL</span>
+</div>
+<div class="flex flex-col divide-y divide-outline-variant/50">
+<!-- Setting Row -->
+<div class="px-lg py-md flex items-center justify-between hover:bg-surface-container-highest transition-colors">
+<div class="flex flex-col gap-xs pr-lg">
+<span class="font-label-md text-label-md text-on-surface">Autonomous Ventilation</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Allow system to actuate roof vents based on dynamic CO2 and thermal thresholds without manual confirmation.</span>
+</div>
+<!-- Custom Toggle (Active) -->
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-10 h-5 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-outline after:border-outline after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary-container peer-checked:after:bg-on-primary-container"></div>
+</label>
+</div>
+<!-- Setting Row -->
+<div class="px-lg py-md flex items-center justify-between hover:bg-surface-container-highest transition-colors">
+<div class="flex flex-col gap-xs pr-lg">
+<span class="font-label-md text-label-md text-on-surface">Emergency Humidity Override</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Automatically engage heavy dehumidification protocols if relative humidity exceeds 85% for &gt;10 minutes.</span>
+</div>
+<!-- Custom Toggle (Active) -->
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-10 h-5 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-outline after:border-outline after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary-container peer-checked:after:bg-on-primary-container"></div>
+</label>
+</div>
+<!-- Setting Row -->
+<div class="px-lg py-md flex items-center justify-between hover:bg-surface-container-highest transition-colors">
+<div class="flex flex-col gap-xs pr-lg">
+<span class="font-label-md text-label-md text-on-surface">Strict Photoperiod Enforcement</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Lock out manual lighting controls during designated 'Dark Phase' schedules.</span>
+</div>
+<!-- Custom Toggle (Inactive) -->
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-10 h-5 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-outline after:border-outline after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary-container peer-checked:after:bg-on-primary-container"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- Card 2: Telemetry Standards -->
+<section class="bg-surface-container border border-outline-variant rounded-xl flex flex-col overflow-hidden">
+<div class="px-lg py-md border-b border-outline-variant bg-surface-container-low">
+<h2 class="font-h2 text-h2 text-on-surface">Telemetry Standards</h2>
+</div>
+<div class="p-lg grid grid-cols-1 md:grid-cols-2 gap-md">
+<!-- Input Field -->
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-label-md text-on-surface-variant">Temperature Scale</label>
+<select class="bg-surface border border-outline-variant rounded-DEFAULT px-md py-sm text-on-surface font-body-md text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none appearance-none w-full">
+<option value="celsius">Celsius (°C)</option>
+<option value="fahrenheit">Fahrenheit (°F)</option>
+<option value="kelvin">Kelvin (K)</option>
+</select>
+</div>
+<!-- Input Field -->
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-label-md text-on-surface-variant">Liquid Volume Measurement</label>
+<select class="bg-surface border border-outline-variant rounded-DEFAULT px-md py-sm text-on-surface font-body-md text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none appearance-none w-full">
+<option value="liters">Liters (L)</option>
+<option value="gallons">Gallons (Gal)</option>
+</select>
+</div>
+<!-- Input Field -->
+<div class="flex flex-col gap-xs md:col-span-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Data Aggregation Interval</label>
+<select class="bg-surface border border-outline-variant rounded-DEFAULT px-md py-sm text-on-surface font-body-md text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none appearance-none w-full">
+<option value="1m">1 Minute (High Density)</option>
+<option selected="" value="5m">5 Minutes (Standard)</option>
+<option value="15m">15 Minutes (Low Bandwidth)</option>
+<option value="1h">1 Hour (Archival)</option>
+</select>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column (Narrow for supplementary settings) -->
+<div class="lg:col-span-4 flex flex-col gap-lg">
+<!-- Card 3: Security & Access -->
+<section class="bg-surface-container border border-outline-variant rounded-xl flex flex-col overflow-hidden">
+<div class="px-lg py-md border-b border-outline-variant bg-surface-container-low">
+<h2 class="font-h2 text-h2 text-on-surface">Terminal Security</h2>
+</div>
+<div class="flex flex-col p-lg gap-md">
+<!-- Toggle -->
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface">Strict Terminal Lock</span>
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-10 h-5 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-outline after:border-outline after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary-container peer-checked:after:bg-on-primary-container"></div>
+</label>
+</div>
+<!-- Input -->
+<div class="flex flex-col gap-xs pt-sm border-t border-outline-variant/50">
+<label class="font-label-md text-label-md text-on-surface-variant">Session Timeout (Minutes)</label>
+<input class="bg-surface border border-outline-variant rounded-DEFAULT px-md py-sm text-on-surface font-mono-data text-mono-data focus:border-primary focus:ring-1 focus:ring-primary outline-none w-full" type="number" value="15"/>
+</div>
+</div>
+</section>
+<!-- Card 4: Hardware Maintenance -->
+<section class="bg-surface-container border border-outline-variant rounded-xl flex flex-col overflow-hidden">
+<div class="px-lg py-md border-b border-outline-variant bg-surface-container-low flex justify-between items-center">
+<h2 class="font-h2 text-h2 text-on-surface">Hardware Diagnostics</h2>
+<span class="material-symbols-outlined text-outline">memory</span>
+</div>
+<div class="p-lg flex flex-col gap-md">
+<p class="font-body-sm text-body-sm text-on-surface-variant">Run a full low-level diagnostic on connected PLCs and sensor arrays. This process may interrupt active data logging for up to 2 minutes.</p>
+<button class="w-full py-sm border border-outline-variant rounded-DEFAULT font-label-md text-label-md text-on-surface hover:bg-surface-variant transition-colors flex items-center justify-center gap-xs">
+<span class="material-symbols-outlined text-[18px]">play_circle</span>
+                                Initialize Scan
+                            </button>
+</div>
+</section>
+</div>
+</div>
+<!-- Action Footer -->
+<div class="mt-md pt-lg border-t border-outline-variant flex justify-end gap-md">
+<button class="px-lg py-sm rounded-DEFAULT border border-outline-variant text-on-surface font-label-md text-label-md hover:bg-surface-variant transition-colors">
+                    Discard Changes
+                </button>
+<button class="px-lg py-sm rounded-DEFAULT bg-primary-container text-on-primary-container font-label-md text-label-md hover:bg-primary hover:text-on-primary transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined text-[18px]">save</span>
+                    Apply Configuration
+                </button>
+</div>
+</main>
+</div>
+</body></html>

@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BioControl Console - Overview</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#360f00",
+                        "primary-fixed": "#dbe1ff",
+                        "tertiary-container": "#bc4800",
+                        "on-primary-container": "#eeefff",
+                        "error-container": "#93000a",
+                        "on-tertiary-container": "#ffede6",
+                        "primary": "#b4c5ff",
+                        "secondary": "#b9c7df",
+                        "background": "#11131b",
+                        "on-primary": "#002a78",
+                        "error": "#ffb4ab",
+                        "on-surface-variant": "#c3c6d7",
+                        "surface-bright": "#373942",
+                        "on-secondary-fixed-variant": "#3a485b",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "on-error": "#690005",
+                        "inverse-surface": "#e1e2ed",
+                        "tertiary": "#ffb596",
+                        "inverse-primary": "#0053db",
+                        "on-background": "#e1e2ed",
+                        "on-error-container": "#ffdad6",
+                        "surface-variant": "#32343d",
+                        "on-secondary": "#233144",
+                        "surface-container-low": "#191b23",
+                        "on-tertiary": "#581e00",
+                        "inverse-on-surface": "#2e3039",
+                        "outline": "#8d90a0",
+                        "tertiary-fixed-dim": "#ffb596",
+                        "surface-tint": "#b4c5ff",
+                        "on-surface": "#e1e2ed",
+                        "surface-container-highest": "#32343d",
+                        "secondary-fixed-dim": "#b9c7df",
+                        "primary-container": "#2563eb",
+                        "surface-container-high": "#282a32",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "on-primary-fixed": "#00174b",
+                        "on-secondary-fixed": "#0d1c2e",
+                        "tertiary-fixed": "#ffdbcd",
+                        "surface-container": "#1d1f27",
+                        "surface": "#11131b",
+                        "outline-variant": "#434655",
+                        "on-secondary-container": "#abb9d1",
+                        "surface-container-lowest": "#0c0e16",
+                        "surface-dim": "#11131b",
+                        "secondary-container": "#3c4a5e",
+                        "on-tertiary-fixed-variant": "#7d2d00",
+                        "secondary-fixed": "#d5e3fc"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "unit": "4px",
+                        "md": "16px",
+                        "xs": "4px",
+                        "container-margin": "24px",
+                        "lg": "24px",
+                        "gutter": "16px",
+                        "sm": "8px"
+                    },
+                    "fontFamily": {
+                        "body-sm": ["Inter"],
+                        "label-md": ["Inter"],
+                        "h1": ["Inter"],
+                        "h2": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display": ["Inter"],
+                        "mono-data": ["JetBrains Mono"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "h1": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "h2": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "mono-data": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex">
+<!-- SideNavBar -->
+<nav class="hidden md:flex fixed left-0 top-0 h-screen w-64 flex-col p-md z-50 bg-surface-container-low border-r border-outline-variant">
+<div class="mb-xl">
+<h1 class="font-h1 text-h1 font-black text-primary tracking-tight">BioControl</h1>
+<p class="font-label-md text-label-md text-on-surface-variant mt-unit">V2.4 Active</p>
+</div>
+<ul class="flex flex-col gap-sm flex-1">
+<li class="flex items-center gap-md px-md py-sm rounded-lg text-primary bg-secondary-container dark:bg-secondary-container font-bold cursor-pointer scale-98 active:scale-95 duration-100 hover:bg-surface-container-highest transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-label-md text-label-md">Overview</span>
+</li>
+<li class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant font-medium cursor-pointer active:opacity-80 hover:bg-surface-container-highest transition-all">
+<span class="material-symbols-outlined">assignment</span>
+<span class="font-label-md text-label-md">Task Board</span>
+</li>
+<li class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant font-medium cursor-pointer active:opacity-80 hover:bg-surface-container-highest transition-all">
+<span class="material-symbols-outlined">precision_manufacturing</span>
+<span class="font-label-md text-label-md">Equipment</span>
+</li>
+<li class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant font-medium cursor-pointer active:opacity-80 hover:bg-surface-container-highest transition-all">
+<span class="material-symbols-outlined">history</span>
+<span class="font-label-md text-label-md">Maintenance Log</span>
+</li>
+</ul>
+<ul class="flex flex-col gap-sm mt-auto border-t border-outline-variant pt-md">
+<li class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant font-medium cursor-pointer active:opacity-80 hover:bg-surface-container-highest transition-all">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-md text-label-md">Settings</span>
+</li>
+<li class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant font-medium cursor-pointer active:opacity-80 hover:bg-surface-container-highest transition-all">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="font-label-md text-label-md">Profile</span>
+</li>
+</ul>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col md:ml-64 w-full bg-surface">
+<!-- TopNavBar -->
+<header class="flex justify-between items-center w-full px-lg h-16 sticky top-0 z-40 bg-surface border-b border-outline-variant">
+<div class="flex items-center md:hidden">
+<h1 class="font-h2 text-h2 text-primary tracking-tight">BioControl Console</h1>
+</div>
+<div class="hidden md:flex items-center bg-surface-container-low border border-outline-variant rounded-lg px-md py-sm w-96">
+<span class="material-symbols-outlined text-on-surface-variant mr-sm">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-body-md w-full text-on-surface placeholder-on-surface-variant p-0 h-auto" placeholder="Search systems, alerts, logs..." type="text"/>
+</div>
+<div class="flex items-center gap-md">
+<button class="p-sm text-on-surface-variant hover:bg-surface-variant transition-colors rounded-full cursor-pointer active:opacity-80 relative">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-sm right-sm w-unit h-unit bg-error rounded-full"></span>
+</button>
+<button class="p-sm text-on-surface-variant hover:bg-surface-variant transition-colors rounded-full cursor-pointer active:opacity-80">
+<span class="material-symbols-outlined">help</span>
+</button>
+<button class="p-sm text-on-surface-variant hover:bg-surface-variant transition-colors rounded-full cursor-pointer active:opacity-80">
+<span class="material-symbols-outlined">apps</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-primary-container overflow-hidden ml-sm border border-outline-variant">
+<img alt="Operator Profile" class="w-full h-full object-cover" data-alt="A headshot of a professional operator in a sterile environment. Utilitarian, precise, dependable aesthetic. Deep dark-mode color palette context. High-contrast, sharp focus. Corporate Minimalist style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCa0lx7XGbsZUdFaIcf1yY77XDWpyPShAj2jiQIArCTwhbmfHigA9M_mqDQgs75kFkMQJ-ZyinpWAJI-Q8sTes96b-wNlsdNhgqCKxdOCWmIVsOdRQAclY-rphXvWXzRk1O6rH6AssXoaGT1B32yJgSq6yI8tN4t-g_w8VRx5XnQdOHRWJsdlLKQLmrZPVdKxJZz0reOqag-zUgR1vTABOlNpjmiq2qUk3QAzPUg3rXonZ1i1jfBvoDAgnxswt-Dpz9xy5wNCMlPeY"/>
+</div>
+</div>
+</header>
+<!-- Dashboard Content -->
+<div class="p-lg flex flex-col gap-lg max-w-[1600px] w-full mx-auto">
+<!-- Page Header & Filters -->
+<div class="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-md">
+<div>
+<h2 class="font-h1 text-h1 text-on-surface">Overview</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">High-level summary of greenhouse operations.</p>
+</div>
+<div class="flex flex-wrap items-center gap-sm">
+<div class="flex items-center bg-surface-container border border-outline-variant rounded-lg p-unit">
+<button class="px-md py-sm rounded-DEFAULT bg-secondary-container text-primary font-label-md text-label-md">All</button>
+<button class="px-md py-sm rounded-DEFAULT text-on-surface-variant hover:bg-surface-variant font-label-md text-label-md transition-colors">Critical</button>
+<button class="px-md py-sm rounded-DEFAULT text-on-surface-variant hover:bg-surface-variant font-label-md text-label-md transition-colors">Warnings</button>
+<button class="px-md py-sm rounded-DEFAULT text-on-surface-variant hover:bg-surface-variant font-label-md text-label-md transition-colors">Active</button>
+</div>
+<button class="flex items-center gap-xs px-md py-sm bg-surface-container border border-outline-variant rounded-lg text-on-surface hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-[18px]">filter_list</span>
+<span class="font-label-md text-label-md">More Filters</span>
+</button>
+</div>
+</div>
+<!-- KPIs -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-md">
+<!-- KPI Card 1 -->
+<div class="bg-[#1E293B] border border-[#334155] rounded-lg p-md flex flex-col justify-between">
+<div class="flex justify-between items-start mb-sm">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">System Health</span>
+<span class="material-symbols-outlined text-primary">monitor_heart</span>
+</div>
+<div class="flex items-end gap-sm">
+<span class="font-display text-display text-on-surface leading-none">98.4%</span>
+<span class="font-body-sm text-body-sm text-tertiary pb-xs flex items-center"><span class="material-symbols-outlined text-[14px]">arrow_downward</span> 0.2%</span>
+</div>
+</div>
+<!-- KPI Card 2 -->
+<div class="bg-[#1E293B] border border-[#334155] rounded-lg p-md flex flex-col justify-between">
+<div class="flex justify-between items-start mb-sm">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Critical Alerts</span>
+<span class="material-symbols-outlined text-error">warning</span>
+</div>
+<div class="flex items-end gap-sm">
+<span class="font-display text-display text-error leading-none">3</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant pb-xs">Requires immediate attention</span>
+</div>
+</div>
+<!-- KPI Card 3 -->
+<div class="bg-[#1E293B] border border-[#334155] rounded-lg p-md flex flex-col justify-between">
+<div class="flex justify-between items-start mb-sm">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Active Tasks</span>
+<span class="material-symbols-outlined text-secondary">checklist</span>
+</div>
+<div class="flex items-end gap-sm">
+<span class="font-display text-display text-on-surface leading-none">12</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant pb-xs">In progress</span>
+</div>
+</div>
+<!-- KPI Card 4 -->
+<div class="bg-[#1E293B] border border-[#334155] rounded-lg p-md flex flex-col justify-between">
+<div class="flex justify-between items-start mb-sm">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Energy Usage</span>
+<span class="material-symbols-outlined text-tertiary">bolt</span>
+</div>
+<div class="flex items-end gap-sm">
+<span class="font-display text-display text-on-surface leading-none">42kW</span>
+<span class="font-body-sm text-body-sm text-primary pb-xs flex items-center"><span class="material-symbols-outlined text-[14px]">arrow_upward</span> 1.5%</span>
+</div>
+</div>
+</div>
+<!-- Bento Grid Main Content -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-md">
+<!-- Operational Events Table -->
+<div class="bg-[#1E293B] border border-[#334155] rounded-lg lg:col-span-8 flex flex-col">
+<div class="p-md border-b border-[#334155] flex justify-between items-center">
+<h3 class="font-h2 text-h2 text-on-surface">Recent Operational Events</h3>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-variant px-sm py-xs rounded">Showing 24 of 156</span>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-high border-b border-[#334155]">
+<th class="p-sm font-label-md text-label-md text-on-surface-variant font-semibold w-12 pl-md"></th>
+<th class="p-sm font-label-md text-label-md text-on-surface-variant font-semibold">Timestamp</th>
+<th class="p-sm font-label-md text-label-md text-on-surface-variant font-semibold">System</th>
+<th class="p-sm font-label-md text-label-md text-on-surface-variant font-semibold">Event Description</th>
+<th class="p-sm font-label-md text-label-md text-on-surface-variant font-semibold pr-md text-right">Status</th>
+</tr>
+</thead>
+<tbody class="font-mono-data text-mono-data">
+<tr class="border-b border-[#334155] hover:bg-surface-variant transition-colors group">
+<td class="p-sm pl-md"><span class="material-symbols-outlined text-error text-[18px]">error</span></td>
+<td class="p-sm text-on-surface-variant">10:42:05</td>
+<td class="p-sm text-on-surface">Irrigation Zone 3</td>
+<td class="p-sm text-on-surface">Flow rate below minimum threshold (2.1 L/m)</td>
+<td class="p-sm pr-md text-right">
+<span class="inline-flex items-center px-sm py-[2px] rounded bg-error/10 text-error font-label-md text-[10px] uppercase border border-error/20">Critical</span>
+</td>
+</tr>
+<tr class="border-b border-[#334155] hover:bg-surface-variant transition-colors group">
+<td class="p-sm pl-md"><span class="material-symbols-outlined text-tertiary text-[18px]">warning</span></td>
+<td class="p-sm text-on-surface-variant">10:38:12</td>
+<td class="p-sm text-on-surface">Climate Unit B</td>
+<td class="p-sm text-on-surface">Humidity variance detected (+5% over setpoint)</td>
+<td class="p-sm pr-md text-right">
+<span class="inline-flex items-center px-sm py-[2px] rounded bg-tertiary/10 text-tertiary font-label-md text-[10px] uppercase border border-tertiary/20">Warning</span>
+</td>
+</tr>
+<tr class="border-b border-[#334155] hover:bg-surface-variant transition-colors group">
+<td class="p-sm pl-md"><span class="material-symbols-outlined text-primary text-[18px]">info</span></td>
+<td class="p-sm text-on-surface-variant">10:15:00</td>
+<td class="p-sm text-on-surface">Lighting Grid A</td>
+<td class="p-sm text-on-surface">Scheduled spectrum shift initiated (Phase 2)</td>
+<td class="p-sm pr-md text-right">
+<span class="inline-flex items-center px-sm py-[2px] rounded bg-primary/10 text-primary font-label-md text-[10px] uppercase border border-primary/20">Info</span>
+</td>
+</tr>
+<tr class="border-b border-[#334155] hover:bg-surface-variant transition-colors group">
+<td class="p-sm pl-md"><span class="material-symbols-outlined text-[#10B981] text-[18px]">check_circle</span></td>
+<td class="p-sm text-on-surface-variant">09:55:30</td>
+<td class="p-sm text-on-surface">Nutrient Doser</td>
+<td class="p-sm text-on-surface">Calibration cycle completed successfully</td>
+<td class="p-sm pr-md text-right">
+<span class="inline-flex items-center px-sm py-[2px] rounded bg-[#10B981]/10 text-[#10B981] font-label-md text-[10px] uppercase border border-[#10B981]/20">Resolved</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-variant transition-colors group">
+<td class="p-sm pl-md"><span class="material-symbols-outlined text-primary text-[18px]">info</span></td>
+<td class="p-sm text-on-surface-variant">09:30:00</td>
+<td class="p-sm text-on-surface">Main Vent</td>
+<td class="p-sm text-on-surface">Automated opening to 15% (Thermal regulation)</td>
+<td class="p-sm pr-md text-right">
+<span class="inline-flex items-center px-sm py-[2px] rounded bg-primary/10 text-primary font-label-md text-[10px] uppercase border border-primary/20">Info</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="p-md mt-auto border-t border-[#334155] flex justify-center">
+<button class="px-md py-sm bg-transparent border border-[#334155] text-on-surface font-label-md text-label-md rounded hover:bg-surface-variant transition-colors w-full">View Full Logs</button>
+</div>
+</div>
+<!-- Sensor Overview (Right Column) -->
+<div class="bg-[#1E293B] border border-[#334155] rounded-lg lg:col-span-4 flex flex-col">
+<div class="p-md border-b border-[#334155]">
+<h3 class="font-h2 text-h2 text-on-surface">Zone Alpha Telemetry</h3>
+</div>
+<div class="p-md flex flex-col gap-md flex-1">
+<!-- Mini Gauge 1 -->
+<div class="flex items-center justify-between p-sm bg-surface-container rounded border border-outline-variant">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-full border-2 border-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[20px]">device_thermostat</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Ambient Temp</p>
+<p class="font-mono-data text-mono-data text-on-surface">24.5 °C</p>
+</div>
+</div>
+<span class="text-xs text-primary bg-primary/10 px-xs py-unit rounded font-mono-data">Optimal</span>
+</div>
+<!-- Mini Gauge 2 -->
+<div class="flex items-center justify-between p-sm bg-surface-container rounded border border-tertiary/50 relative overflow-hidden">
+<div class="absolute inset-0 bg-tertiary/5 opacity-50"></div>
+<div class="flex items-center gap-md relative z-10">
+<div class="w-10 h-10 rounded-full border-2 border-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary text-[20px]">water_drop</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Relative Humidity</p>
+<p class="font-mono-data text-mono-data text-on-surface">68.2 %</p>
+</div>
+</div>
+<span class="text-xs text-tertiary bg-tertiary/10 px-xs py-unit rounded font-mono-data relative z-10">Elevated</span>
+</div>
+<!-- Mini Gauge 3 -->
+<div class="flex items-center justify-between p-sm bg-surface-container rounded border border-outline-variant">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-full border-2 border-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[20px]">light_mode</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">PAR Levels</p>
+<p class="font-mono-data text-mono-data text-on-surface">850 µmol</p>
+</div>
+</div>
+<span class="text-xs text-primary bg-primary/10 px-xs py-unit rounded font-mono-data">Optimal</span>
+</div>
+<!-- System Controls Shortcut -->
+<div class="mt-auto pt-md border-t border-[#334155]">
+<p class="font-label-md text-label-md text-on-surface-variant mb-sm">Quick Overrides</p>
+<div class="flex gap-sm">
+<button class="flex-1 px-sm py-sm bg-primary-container text-on-primary-container font-label-md text-label-md rounded hover:opacity-90 transition-opacity flex items-center justify-center gap-xs">
+<span class="material-symbols-outlined text-[16px]">air</span> Vent
+                                </button>
+<button class="flex-1 px-sm py-sm border border-[#334155] text-on-surface font-label-md text-label-md rounded hover:bg-surface-variant transition-colors flex items-center justify-center gap-xs">
+<span class="material-symbols-outlined text-[16px]">water</span> Mist
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

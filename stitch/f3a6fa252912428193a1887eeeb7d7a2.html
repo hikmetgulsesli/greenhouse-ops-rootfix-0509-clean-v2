@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BioControl - Task Board</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#360f00",
+                        "primary-fixed": "#dbe1ff",
+                        "tertiary-container": "#bc4800",
+                        "on-primary-container": "#eeefff",
+                        "error-container": "#93000a",
+                        "on-tertiary-container": "#ffede6",
+                        "primary": "#b4c5ff",
+                        "secondary": "#b9c7df",
+                        "background": "#11131b",
+                        "on-primary": "#002a78",
+                        "error": "#ffb4ab",
+                        "on-surface-variant": "#c3c6d7",
+                        "surface-bright": "#373942",
+                        "on-secondary-fixed-variant": "#3a485b",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "on-error": "#690005",
+                        "inverse-surface": "#e1e2ed",
+                        "tertiary": "#ffb596",
+                        "inverse-primary": "#0053db",
+                        "on-background": "#e1e2ed",
+                        "on-error-container": "#ffdad6",
+                        "surface-variant": "#32343d",
+                        "on-secondary": "#233144",
+                        "surface-container-low": "#191b23",
+                        "on-tertiary": "#581e00",
+                        "inverse-on-surface": "#2e3039",
+                        "outline": "#8d90a0",
+                        "tertiary-fixed-dim": "#ffb596",
+                        "surface-tint": "#b4c5ff",
+                        "on-surface": "#e1e2ed",
+                        "surface-container-highest": "#32343d",
+                        "secondary-fixed-dim": "#b9c7df",
+                        "primary-container": "#2563eb",
+                        "surface-container-high": "#282a32",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "on-primary-fixed": "#00174b",
+                        "on-secondary-fixed": "#0d1c2e",
+                        "tertiary-fixed": "#ffdbcd",
+                        "surface-container": "#1d1f27",
+                        "surface": "#11131b",
+                        "outline-variant": "#434655",
+                        "on-secondary-container": "#abb9d1",
+                        "surface-container-lowest": "#0c0e16",
+                        "surface-dim": "#11131b",
+                        "secondary-container": "#3c4a5e",
+                        "on-tertiary-fixed-variant": "#7d2d00",
+                        "secondary-fixed": "#d5e3fc"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "unit": "4px",
+                        "md": "16px",
+                        "xs": "4px",
+                        "container-margin": "24px",
+                        "lg": "24px",
+                        "gutter": "16px",
+                        "sm": "8px"
+                    },
+                    "fontFamily": {
+                        "body-sm": ["Inter"],
+                        "label-md": ["Inter"],
+                        "h1": ["Inter"],
+                        "h2": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display": ["Inter"],
+                        "mono-data": ["JetBrains Mono"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "h1": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "h2": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "mono-data": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Hide scrollbar for kanban board horizontal scroll but keep functionality */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+        
+        /* Custom scrollbar for column vertical scrolling */
+        .task-column::-webkit-scrollbar {
+            width: 4px;
+        }
+        .task-column::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .task-column::-webkit-scrollbar-thumb {
+            background-color: #434655; /* outline-variant */
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background h-screen overflow-hidden flex">
+<!-- SideNavBar (Shared Component) -->
+<nav class="fixed left-0 top-0 h-screen w-64 flex flex-col p-md z-50 bg-surface-container-low border-r border-outline-variant">
+<!-- Header -->
+<div class="flex items-center gap-sm mb-xl px-sm">
+<div class="w-8 h-8 rounded bg-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-primary-container" data-icon="eco">eco</span>
+</div>
+<div class="flex flex-col">
+<span class="font-h1 text-h1 font-black text-primary leading-none tracking-tight">BioControl</span>
+<span class="font-label-md text-label-md text-outline leading-none mt-xs">V2.4 Active</span>
+</div>
+</div>
+<!-- Navigation Links -->
+<div class="flex flex-col gap-xs flex-1">
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant font-medium hover:bg-surface-container-highest transition-all scale-98 active:scale-95 duration-100" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-label-md text-label-md">Overview</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-primary bg-secondary-container font-bold scale-98 active:scale-95 duration-100" href="#">
+<span class="material-symbols-outlined" data-icon="assignment" data-weight="fill" style="font-variation-settings: 'FILL' 1;">assignment</span>
+<span class="font-label-md text-label-md">Task Board</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant font-medium hover:bg-surface-container-highest transition-all scale-98 active:scale-95 duration-100" href="#">
+<span class="material-symbols-outlined" data-icon="precision_manufacturing">precision_manufacturing</span>
+<span class="font-label-md text-label-md">Equipment</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant font-medium hover:bg-surface-container-highest transition-all scale-98 active:scale-95 duration-100" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-label-md text-label-md">Maintenance Log</span>
+</a>
+</div>
+<!-- Bottom Links -->
+<div class="flex flex-col gap-xs mt-auto pt-md border-t border-outline-variant">
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant font-medium hover:bg-surface-container-highest transition-all scale-98 active:scale-95 duration-100" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-label-md text-label-md">Settings</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant font-medium hover:bg-surface-container-highest transition-all scale-98 active:scale-95 duration-100" href="#">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+<span class="font-label-md text-label-md">Profile</span>
+</a>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="ml-64 flex-1 flex flex-col h-screen relative">
+<!-- TopNavBar (Shared Component) -->
+<header class="flex justify-between items-center w-full px-lg h-16 sticky top-0 z-40 bg-surface border-b border-outline-variant shrink-0">
+<!-- Left: Brand / Search -->
+<div class="flex items-center gap-xl">
+<span class="font-h2 text-h2 text-primary tracking-tight">BioControl Console</span>
+<div class="relative hidden lg:block w-64">
+<span class="material-symbols-outlined absolute left-sm top-1/2 -translate-y-1/2 text-outline text-body-lg" data-icon="search">search</span>
+<input class="w-full bg-surface-container-high border border-outline-variant rounded py-sm pl-xl pr-sm font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" placeholder="Search tasks, equipment ID..." type="text"/>
+</div>
+</div>
+<!-- Right: Actions -->
+<div class="flex items-center gap-sm">
+<button class="p-sm rounded-full text-on-surface-variant hover:bg-surface-variant transition-colors cursor-pointer active:opacity-80 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-sm rounded-full text-on-surface-variant hover:bg-surface-variant transition-colors cursor-pointer active:opacity-80 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+</button>
+<button class="p-sm rounded-full text-on-surface-variant hover:bg-surface-variant transition-colors cursor-pointer active:opacity-80 flex items-center justify-center mr-sm">
+<span class="material-symbols-outlined" data-icon="apps">apps</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-surface-container-highest border border-outline-variant overflow-hidden shrink-0 cursor-pointer">
+<img alt="Operator Profile" class="w-full h-full object-cover" data-alt="A close-up, professionally lit headshot of a male technician in a dark, high-tech control room environment. He wears a subtle, dark uniform. The lighting is cool, leaning into blues and crisp whites, reflecting off a digital console out of frame. Utilitarian, focused, and dependable aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvpbev2kC13Ho69MbmhTnDjdd2K-uT6Xl3EZYBiXDlYQr1lOUCDalZesNRrnLcKNQijqvm246kl847CIZooHh1b4i6NZoCuIawxUC8wpQBmu5ubQY-hFtJOOdMaXhEEG-_tZXM8cHHqZ2pI8qUkEkhU_Xdn-JeaWZno83RHwgtgIL5cJ_azR1kBYkjdE4k0jgC2SNfVgBj6XQjRwDVVOnPLBE63ZI88paJs6ZyMj-o0PLFi11GKj4DReWk5I8hbysUOAjjQI8UZdc"/>
+</div>
+</div>
+</header>
+<!-- Board Toolbar -->
+<div class="px-lg py-md flex items-center justify-between shrink-0 border-b border-outline-variant bg-surface-dim">
+<div class="flex items-center gap-md">
+<h1 class="font-h1 text-h1 text-on-surface">Operational Task Board</h1>
+<span class="bg-surface-container-high text-on-surface-variant font-mono-data text-mono-data px-sm py-xs rounded border border-outline-variant">Zone Alpha</span>
+</div>
+<div class="flex items-center gap-md">
+<div class="flex bg-surface-container border border-outline-variant rounded p-[2px]">
+<button class="px-md py-xs rounded bg-surface-variant text-on-surface font-label-md text-label-md shadow-sm">Board</button>
+<button class="px-md py-xs rounded text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors">List</button>
+</div>
+<button class="bg-primary text-on-primary font-label-md text-label-md px-md py-sm rounded flex items-center gap-xs hover:bg-primary-fixed transition-colors shadow-sm">
+<span class="material-symbols-outlined text-body-lg leading-none" data-icon="add">add</span>
+                    New Task
+                </button>
+</div>
+</div>
+<!-- Kanban Canvas -->
+<div class="flex-1 overflow-x-auto no-scrollbar bg-background p-lg">
+<div class="flex gap-md h-full min-w-max">
+<!-- Column: To Do -->
+<div class="w-[340px] flex-none flex flex-col bg-surface-container-low rounded-lg border border-outline-variant overflow-hidden">
+<div class="p-md border-b border-outline-variant flex items-center justify-between shrink-0 bg-surface">
+<div class="flex items-center gap-sm">
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+<h2 class="font-label-md text-label-md text-on-surface uppercase tracking-wider">To Do</h2>
+</div>
+<span class="font-mono-data text-mono-data text-on-surface-variant bg-surface-container-highest px-xs py-[2px] rounded">3</span>
+</div>
+<div class="p-sm flex flex-col gap-sm overflow-y-auto task-column h-full">
+<!-- Task Card: High Priority -->
+<div class="bg-surface p-md rounded border border-outline-variant flex flex-col gap-sm hover:border-primary transition-colors cursor-grab active:cursor-grabbing group shadow-sm">
+<div class="flex items-start justify-between">
+<div class="flex gap-xs">
+<span class="px-xs py-[2px] rounded bg-error-container text-on-error-container font-label-md text-[10px] uppercase leading-tight tracking-wider">High</span>
+<span class="px-xs py-[2px] rounded bg-surface-container-high text-on-surface-variant font-label-md text-[10px] uppercase leading-tight tracking-wider border border-outline-variant">Sensors</span>
+</div>
+<button class="text-outline hover:text-on-surface opacity-0 group-hover:opacity-100 transition-opacity"><span class="material-symbols-outlined text-body-lg" data-icon="more_horiz">more_horiz</span></button>
+</div>
+<div>
+<h3 class="font-h2 text-h2 text-on-surface leading-tight mb-xs">Recalibrate Nutrient Dosing Pumps</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Pumps A and C in Sector 4 are reporting a 5% deviation from target EC levels. Requires manual override and flush sequence.</p>
+</div>
+<div class="mt-xs flex items-center justify-between pt-sm border-t border-outline-variant">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-outline text-body-sm" data-icon="calendar_today">calendar_today</span>
+<span class="font-mono-data text-body-sm text-error font-medium">Today 14:00</span>
+</div>
+<div class="flex -space-x-2">
+<div class="w-6 h-6 rounded-full bg-surface-container-highest border border-surface overflow-hidden">
+<img alt="Tech" class="w-full h-full object-cover" data-alt="A crisp, high-contrast headshot of a female engineer in a sterile, dark technological environment. Cool blue accent lighting highlights her focused expression. She wears a minimalist dark grey technical uniform. The aesthetic is modern corporate, precise, and utilitarian." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmiObG8nuUrZ9NCMg2bBlPgyxTyV9Khd7Vi4lflzWOwR_Fe19hA4VoCtWs96kITW3YzlwsQZYXcx2PXafPz1DaZ7ZSTfJV06AeOThzAKgQYhLOWOUVEqFbTm5lZ4XA6Brr5zDzwxghH1J9vriqDB66M6XanRMLHEy74Fi8TaN4NdM8EaSsFVa070lZ0Xbnl4o_61TqQsglViXW-bcpQ_TVvRk6w9Ki6DTAjYgmwbGiBCZDEbJl4efubkG2AD8GiirKkAgLu7LK4jw"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Task Card: Medium Priority -->
+<div class="bg-surface p-md rounded border border-outline-variant flex flex-col gap-sm hover:border-primary transition-colors cursor-grab active:cursor-grabbing group shadow-sm">
+<div class="flex items-start justify-between">
+<div class="flex gap-xs">
+<span class="px-xs py-[2px] rounded bg-tertiary-container text-on-tertiary-container font-label-md text-[10px] uppercase leading-tight tracking-wider">Med</span>
+<span class="px-xs py-[2px] rounded bg-surface-container-high text-on-surface-variant font-label-md text-[10px] uppercase leading-tight tracking-wider border border-outline-variant">Lighting</span>
+</div>
+<button class="text-outline hover:text-on-surface opacity-0 group-hover:opacity-100 transition-opacity"><span class="material-symbols-outlined text-body-lg" data-icon="more_horiz">more_horiz</span></button>
+</div>
+<div>
+<h3 class="font-h2 text-h2 text-on-surface leading-tight mb-xs">Replace LED Array Array-B2</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Spectrum analyzer shows a drop in deep red wavelengths. Swap out the modular unit and return the old one for diagnostics.</p>
+</div>
+<div class="mt-xs flex items-center justify-between pt-sm border-t border-outline-variant">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-outline text-body-sm" data-icon="calendar_today">calendar_today</span>
+<span class="font-mono-data text-body-sm text-on-surface-variant">Tomorrow</span>
+</div>
+<div class="flex -space-x-2">
+<div class="w-6 h-6 rounded-full bg-secondary-container text-on-secondary-container border border-surface flex items-center justify-center font-label-md text-[10px]">
+                                        JS
+                                    </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Column: In Progress -->
+<div class="w-[340px] flex-none flex flex-col bg-surface-container-low rounded-lg border border-outline-variant overflow-hidden">
+<div class="p-md border-b border-outline-variant flex items-center justify-between shrink-0 bg-surface">
+<div class="flex items-center gap-sm">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<h2 class="font-label-md text-label-md text-on-surface uppercase tracking-wider">In Progress</h2>
+</div>
+<span class="font-mono-data text-mono-data text-on-surface-variant bg-surface-container-highest px-xs py-[2px] rounded">1</span>
+</div>
+<div class="p-sm flex flex-col gap-sm overflow-y-auto task-column h-full">
+<!-- Task Card: Low Priority -->
+<div class="bg-surface p-md rounded border border-primary flex flex-col gap-sm hover:border-primary-fixed transition-colors cursor-grab active:cursor-grabbing shadow-sm relative overflow-hidden">
+<!-- Active indicator strip -->
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary"></div>
+<div class="flex items-start justify-between pl-xs">
+<div class="flex gap-xs">
+<span class="px-xs py-[2px] rounded bg-secondary-container text-on-secondary-container font-label-md text-[10px] uppercase leading-tight tracking-wider">Low</span>
+<span class="px-xs py-[2px] rounded bg-surface-container-high text-on-surface-variant font-label-md text-[10px] uppercase leading-tight tracking-wider border border-outline-variant">HVAC</span>
+</div>
+<button class="text-outline hover:text-on-surface"><span class="material-symbols-outlined text-body-lg" data-icon="more_horiz">more_horiz</span></button>
+</div>
+<div class="pl-xs">
+<h3 class="font-h2 text-h2 text-on-surface leading-tight mb-xs">Filter Replacement - Main Intake</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Standard quarterly replacement of HEPA filters in the central circulation hub. Log the pressure differential post-swap.</p>
+<!-- Subtasks / Progress -->
+<div class="mt-md flex flex-col gap-xs">
+<div class="flex items-center justify-between font-mono-data text-[10px] text-on-surface-variant">
+<span>Progress</span>
+<span>50%</span>
+</div>
+<div class="w-full h-1 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="w-1/2 h-full bg-primary rounded-full"></div>
+</div>
+</div>
+</div>
+<div class="mt-xs flex items-center justify-between pt-sm border-t border-outline-variant pl-xs">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-outline text-body-sm" data-icon="schedule">schedule</span>
+<span class="font-mono-data text-body-sm text-primary">Working...</span>
+</div>
+<div class="flex -space-x-2">
+<div class="w-6 h-6 rounded-full bg-surface-container-highest border border-surface overflow-hidden">
+<img alt="Operator Profile" class="w-full h-full object-cover" data-alt="A close-up, professionally lit headshot of a male technician in a dark, high-tech control room environment. He wears a subtle, dark uniform. The lighting is cool, leaning into blues and crisp whites, reflecting off a digital console out of frame. Utilitarian, focused, and dependable aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSa4GfXf-uislbaXgn7fVc8atxH5_WCPJ93xOjxF-yZmjdTlkwCEZtO8Lqd9VCRehPFsXMi-Hv1yY87NOzRGa2IlChan_JDuBv_b6Qv9jSbwmtD5EgjEPoC4s_4cEcI4BckmdP1-cUWpbSPSluK5uvCnjggcfzWpTQGvbyESTvOE0DKR6H-TGLCKSmbr23P1UMs2n7DovOW0AE3rfLB8MpI52eOquB7kWrN166nlZJYpQoVO-wMG1ARJOuGIcGGfbKqilLjynHutA"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Column: Review -->
+<div class="w-[340px] flex-none flex flex-col bg-surface-container-low rounded-lg border border-outline-variant overflow-hidden">
+<div class="p-md border-b border-outline-variant flex items-center justify-between shrink-0 bg-surface">
+<div class="flex items-center gap-sm">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<h2 class="font-label-md text-label-md text-on-surface uppercase tracking-wider">Review</h2>
+</div>
+<span class="font-mono-data text-mono-data text-on-surface-variant bg-surface-container-highest px-xs py-[2px] rounded">1</span>
+</div>
+<div class="p-sm flex flex-col gap-sm overflow-y-auto task-column h-full">
+<!-- Task Card: Under Review -->
+<div class="bg-surface-container-high p-md rounded border border-outline-variant flex flex-col gap-sm opacity-90 hover:opacity-100 transition-opacity cursor-grab active:cursor-grabbing group shadow-sm">
+<div class="flex items-start justify-between">
+<div class="flex gap-xs">
+<span class="px-xs py-[2px] rounded bg-error-container text-on-error-container font-label-md text-[10px] uppercase leading-tight tracking-wider">High</span>
+<span class="px-xs py-[2px] rounded bg-surface-container-high text-on-surface-variant font-label-md text-[10px] uppercase leading-tight tracking-wider border border-outline-variant">Software</span>
+</div>
+<span class="material-symbols-outlined text-tertiary text-body-lg" data-icon="policy">policy</span>
+</div>
+<div>
+<h3 class="font-h2 text-h2 text-on-surface leading-tight mb-xs">Firmware Update v2.4.1 deployment</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Awaiting supervisor sign-off before pushing the patch to the micro-climate controllers in Zone Beta.</p>
+</div>
+<div class="mt-xs flex items-center justify-between pt-sm border-t border-outline-variant">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-outline text-body-sm" data-icon="verified_user">verified_user</span>
+<span class="font-mono-data text-body-sm text-tertiary">Awaiting Auth</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Column: Done -->
+<div class="w-[340px] flex-none flex flex-col bg-surface-container-low rounded-lg border border-outline-variant overflow-hidden opacity-80">
+<div class="p-md border-b border-outline-variant flex items-center justify-between shrink-0 bg-surface">
+<div class="flex items-center gap-sm">
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+<h2 class="font-label-md text-label-md text-outline uppercase tracking-wider">Done</h2>
+</div>
+<span class="font-mono-data text-mono-data text-outline bg-surface-container-highest px-xs py-[2px] rounded">12</span>
+</div>
+<div class="p-sm flex flex-col gap-sm overflow-y-auto task-column h-full">
+<!-- Task Card: Completed -->
+<div class="bg-surface-container p-md rounded border border-outline-variant/50 flex flex-col gap-sm shadow-sm relative">
+<!-- Overlay to make it look "done" -->
+<div class="absolute inset-0 bg-background/20 rounded pointer-events-none"></div>
+<div class="flex items-start justify-between">
+<div class="flex gap-xs">
+<span class="px-xs py-[2px] rounded bg-secondary-container/50 text-on-secondary-container/70 font-label-md text-[10px] uppercase leading-tight tracking-wider">Med</span>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="check_circle">check_circle</span>
+</div>
+<div>
+<h3 class="font-h2 text-h2 text-on-surface-variant line-through leading-tight mb-xs">Reseed Propagation Trays (Batch 402)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant/70 line-clamp-1">Completed seeding protocol for basil varietals.</p>
+</div>
+<div class="mt-xs flex items-center justify-between pt-sm border-t border-outline-variant/50">
+<div class="flex items-center gap-xs">
+<span class="font-mono-data text-body-sm text-outline">Oct 24, 08:30</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

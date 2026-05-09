@@ -1,0 +1,5505 @@
+{
+  "generatedAt": "2026-05-09T17:13:46.559Z",
+  "screenCount": 10,
+  "screens": {
+    "0b52584bb92b452e972d7bbefa1d6187": {
+      "screenId": "0b52584bb92b452e972d7bbefa1d6187",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "nav",
+          "layout": "flex-col",
+          "classes": [
+            "hidden",
+            "md:flex",
+            "flex-col",
+            "fixed",
+            "left-0",
+            "top-0",
+            "h-screen",
+            "w-64",
+            "p-md",
+            "z-50"
+          ],
+          "childCount": 9
+        },
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "md:hidden",
+            "flex",
+            "justify-between",
+            "items-center",
+            "w-full",
+            "px-lg",
+            "h-16",
+            "sticky",
+            "top-0",
+            "z-40"
+          ],
+          "childCount": 1
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "flex-1",
+            "md:ml-64",
+            "p-lg",
+            "md:p-xl",
+            "flex",
+            "justify-center",
+            "items-start"
+          ],
+          "childCount": 26
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "Update Photo",
+          "classes": [
+            "bg-primary",
+            "hover:bg-primary-fixed",
+            "text-on-primary",
+            "px-md",
+            "py-sm",
+            "rounded-DEFAULT",
+            "font-label-md",
+            "text-label-md",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "gap-xs"
+          ],
+          "icon": "upload",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Update",
+          "classes": [
+            "border",
+            "border-outline-variant",
+            "text-on-surface",
+            "hover:bg-surface-variant",
+            "px-md",
+            "py-sm",
+            "rounded-DEFAULT",
+            "font-label-md",
+            "text-label-md",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "End Session",
+          "classes": [
+            "bg-error-container",
+            "hover:bg-error",
+            "text-on-error-container",
+            "hover:text-background",
+            "px-lg",
+            "py-sm",
+            "rounded-DEFAULT",
+            "font-label-md",
+            "text-label-md",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "gap-xs"
+          ],
+          "icon": "logout",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/logout",
+          "expectedRoute": "/logout",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "BioControl V2.4 Active",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "J. Doe L3 Technician",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "email",
+          "label": "email",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "bg-surface",
+            "text-on-surface",
+            "font-mono-data",
+            "text-mono-data",
+            "p-sm",
+            "rounded",
+            "border",
+            "border-outline-variant",
+            "focus:border-primary",
+            "focus:ring-1",
+            "focus:ring-primary",
+            "outline-none",
+            "w-full",
+            "opacity-70",
+            "cursor-not-allowed"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "text",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "bg-surface",
+            "text-on-surface",
+            "font-body-md",
+            "text-body-md",
+            "p-sm",
+            "rounded",
+            "border",
+            "border-outline-variant",
+            "focus:border-primary",
+            "focus:ring-1",
+            "focus:ring-primary",
+            "outline-none",
+            "w-full",
+            "opacity-70",
+            "cursor-not-allowed"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "password",
+          "label": "New Password",
+          "placeholder": "New Password",
+          "name": "",
+          "classes": [
+            "bg-surface",
+            "text-on-surface",
+            "font-body-md",
+            "text-body-md",
+            "p-sm",
+            "rounded",
+            "border",
+            "border-outline-variant",
+            "focus:border-primary",
+            "focus:ring-1",
+            "focus:ring-primary",
+            "outline-none",
+            "flex-1"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Overview",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "assignment",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "precision_manufacturing",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "history",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "account_circle",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "dashboard",
+        "assignment",
+        "precision_manufacturing",
+        "history",
+        "settings",
+        "account_circle",
+        "notifications",
+        "upload",
+        "logout"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuCtFB6JCaDbQabvDNoIGQp_CshDa2fe88kSEwwlNgAzlv04MkM2-kXzzVOsi7Z69sWNd6ZayYi_ISydHlDds2-KBP-GCQdF2QMFFYc5YfAxrsTv4RoR0PhLcZ3lHeKRFzK4IxZom-Td5ITKtQUFZo",
+          "alt": "Operator Profile"
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuCPygfOTunHf54qacwf5rRp_eesNe5AQINIGc5aQbQVSacVG4YoENxbVUNmrxKIRq0aRrMYy83hR3kI_0DQENrryumb3CepmhK6Ek4JHAwyjljOUAvD82Na0_Gv5gYcn-EO2f3QTLFjueoV9Gzmm0",
+          "alt": "Operator Profile"
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuBxE1My5Kiop6RywJ1Ym14MPg5p3lYy0d_OvKOPCxYWoaUIR1Co5UUL227Mg8ph5zcuqfeuGVIKYXis3enZh6rAKJzjgrxzBqyB7sPKmrBWUFwqKK0NlRqPpgh0QbGJTpfUIwt_R8mE2QLdwgbOOw",
+          "alt": "Operator Profile"
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "on-tertiary-fixed": "#360f00",
+        "primary-fixed": "#dbe1ff",
+        "tertiary-container": "#bc4800",
+        "on-primary-container": "#eeefff",
+        "error-container": "#93000a",
+        "on-tertiary-container": "#ffede6",
+        "primary": "#b4c5ff",
+        "secondary": "#b9c7df",
+        "background": "#11131b",
+        "on-primary": "#002a78",
+        "error": "#ffb4ab",
+        "on-surface-variant": "#c3c6d7",
+        "surface-bright": "#373942",
+        "on-secondary-fixed-variant": "#3a485b",
+        "primary-fixed-dim": "#b4c5ff",
+        "on-error": "#690005",
+        "inverse-surface": "#e1e2ed",
+        "tertiary": "#ffb596",
+        "inverse-primary": "#0053db",
+        "on-background": "#e1e2ed",
+        "on-error-container": "#ffdad6",
+        "surface-variant": "#32343d",
+        "on-secondary": "#233144",
+        "surface-container-low": "#191b23",
+        "on-tertiary": "#581e00",
+        "inverse-on-surface": "#2e3039",
+        "outline": "#8d90a0",
+        "tertiary-fixed-dim": "#ffb596",
+        "surface-tint": "#b4c5ff",
+        "on-surface": "#e1e2ed",
+        "surface-container-highest": "#32343d",
+        "secondary-fixed-dim": "#b9c7df",
+        "primary-container": "#2563eb",
+        "surface-container-high": "#282a32",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-primary-fixed": "#00174b",
+        "on-secondary-fixed": "#0d1c2e",
+        "tertiary-fixed": "#ffdbcd",
+        "surface-container": "#1d1f27",
+        "surface": "#11131b",
+        "outline-variant": "#434655",
+        "on-secondary-container": "#abb9d1",
+        "surface-container-lowest": "#0c0e16",
+        "surface-dim": "#11131b",
+        "secondary-container": "#3c4a5e",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "secondary-fixed": "#d5e3fc"
+      },
+      "fonts": [
+        "Inter",
+        "JetBrains Mono",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Overview",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "icon": "assignment",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "icon": "precision_manufacturing",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "icon": "history",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "icon": "account_circle",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "Update Photo",
+          "icon": "upload",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Update",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "End Session",
+          "icon": "logout",
+          "action": "navigate",
+          "route": "/logout",
+          "expectedBehavior": "navigate:/logout"
+        },
+        {
+          "kind": "button",
+          "label": "BioControl V2.4 Active",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "J. Doe L3 Technician",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "email",
+          "type": "email",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "text",
+          "type": "text",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "New Password",
+          "type": "password",
+          "placeholder": "New Password",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "BioControl V2.4 Active",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Overview",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "icon": "assignment",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "icon": "precision_manufacturing",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "icon": "history",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "icon": "account_circle",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "J. Doe L3 Technician",
+          "icon": null,
+          "active": false
+        }
+      ],
+      "title": "Profile/Account"
+    },
+    "40c38d1aab22466dbbf1dd81463ef584": {
+      "screenId": "40c38d1aab22466dbbf1dd81463ef584",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "nav",
+          "layout": "flex-col",
+          "classes": [
+            "hidden",
+            "md:flex",
+            "fixed",
+            "left-0",
+            "top-0",
+            "h-screen",
+            "w-64",
+            "flex-col",
+            "p-md",
+            "z-50"
+          ],
+          "childCount": 9
+        },
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "flex",
+            "justify-between",
+            "items-center",
+            "w-full",
+            "px-lg",
+            "h-16",
+            "sticky",
+            "top-0",
+            "z-40",
+            "bg-surface"
+          ],
+          "childCount": 4
+        },
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "flex-1",
+            "p-container-margin",
+            "w-full",
+            "max-w-[1200px]",
+            "mx-auto",
+            "flex",
+            "flex-col",
+            "gap-lg"
+          ],
+          "childCount": 33
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "w-10",
+            "h-10",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center",
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "cursor-pointer",
+            "active:opacity-80",
+            "relative"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "help",
+          "classes": [
+            "w-10",
+            "h-10",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center",
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "cursor-pointer",
+            "active:opacity-80"
+          ],
+          "icon": "help",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/help",
+          "expectedRoute": "/help",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "apps",
+          "classes": [
+            "w-10",
+            "h-10",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center",
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "cursor-pointer",
+            "active:opacity-80"
+          ],
+          "icon": "apps",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "General",
+          "classes": [
+            "pb-sm",
+            "border-b-2",
+            "border-primary",
+            "text-primary",
+            "font-label-md",
+            "text-label-md",
+            "uppercase",
+            "tracking-wider",
+            "relative",
+            "top-[1px]"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Notifications",
+          "classes": [
+            "pb-sm",
+            "border-b-2",
+            "border-transparent",
+            "text-on-surface-variant",
+            "hover:text-on-surface",
+            "transition-colors",
+            "font-label-md",
+            "text-label-md",
+            "uppercase",
+            "tracking-wider"
+          ],
+          "icon": null,
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "Storage",
+          "classes": [
+            "pb-sm",
+            "border-b-2",
+            "border-transparent",
+            "text-on-surface-variant",
+            "hover:text-on-surface",
+            "transition-colors",
+            "font-label-md",
+            "text-label-md",
+            "uppercase",
+            "tracking-wider"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "System Integration",
+          "classes": [
+            "pb-sm",
+            "border-b-2",
+            "border-transparent",
+            "text-on-surface-variant",
+            "hover:text-on-surface",
+            "transition-colors",
+            "font-label-md",
+            "text-label-md",
+            "uppercase",
+            "tracking-wider"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Initialize Scan",
+          "classes": [
+            "w-full",
+            "py-sm",
+            "border",
+            "border-outline-variant",
+            "rounded-DEFAULT",
+            "font-label-md",
+            "text-label-md",
+            "text-on-surface",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-xs"
+          ],
+          "icon": "play_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Discard Changes",
+          "classes": [
+            "px-lg",
+            "py-sm",
+            "rounded-DEFAULT",
+            "border",
+            "border-outline-variant",
+            "text-on-surface",
+            "font-label-md",
+            "text-label-md",
+            "hover:bg-surface-variant",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Apply Configuration",
+          "classes": [
+            "px-lg",
+            "py-sm",
+            "rounded-DEFAULT",
+            "bg-primary-container",
+            "text-on-primary-container",
+            "font-label-md",
+            "text-label-md",
+            "hover:bg-primary",
+            "hover:text-on-primary",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "gap-xs"
+          ],
+          "icon": "save",
+          "action": "form-submit",
+          "expectedBehavior": "validate inputs and submit/apply changes"
+        },
+        {
+          "kind": "button",
+          "label": "compost",
+          "classes": [],
+          "icon": "compost",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "BioControl V2.4 Active",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Search telemetry...",
+          "placeholder": "Search telemetry...",
+          "name": "",
+          "classes": [
+            "bg-transparent",
+            "border-none",
+            "outline-none",
+            "text-on-surface",
+            "font-body-sm",
+            "text-body-sm",
+            "w-full",
+            "placeholder-on-surface-variant/50",
+            "focus:ring-0",
+            "p-0"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "checkbox",
+          "label": "checkbox",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "sr-only",
+            "peer"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "select",
+          "label": "select",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "bg-surface",
+            "border",
+            "border-outline-variant",
+            "rounded-DEFAULT",
+            "px-md",
+            "py-sm",
+            "text-on-surface",
+            "font-body-md",
+            "text-body-md",
+            "focus:border-primary",
+            "focus:ring-1",
+            "focus:ring-primary",
+            "outline-none",
+            "appearance-none",
+            "w-full"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "number",
+          "label": "number",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "bg-surface",
+            "border",
+            "border-outline-variant",
+            "rounded-DEFAULT",
+            "px-md",
+            "py-sm",
+            "text-on-surface",
+            "font-mono-data",
+            "text-mono-data",
+            "focus:border-primary",
+            "focus:ring-1",
+            "focus:ring-primary",
+            "outline-none",
+            "w-full"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Overview",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "assignment",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "precision_manufacturing",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "history",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "account_circle",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "compost",
+        "dashboard",
+        "assignment",
+        "precision_manufacturing",
+        "history",
+        "settings",
+        "account_circle",
+        "search",
+        "notifications",
+        "help",
+        "apps",
+        "memory",
+        "play_circle",
+        "save"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDilC8YzlEcc8_wAUFi-Qdl7OYQc1PDXDOVKSoF8UEX9Qaw70TqaV69lsviQRjEFBHu7sa3xZ59E3D8gB1gVw1puO-ueXY0PSudPF7z3g3dIpRi_wp_8UyiH7VVhXBKJYN2HlGaorWU4qrx1hOBYm",
+          "alt": "Operator Profile"
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "on-tertiary-fixed": "#360f00",
+        "primary-fixed": "#dbe1ff",
+        "tertiary-container": "#bc4800",
+        "on-primary-container": "#eeefff",
+        "error-container": "#93000a",
+        "on-tertiary-container": "#ffede6",
+        "primary": "#b4c5ff",
+        "secondary": "#b9c7df",
+        "background": "#11131b",
+        "on-primary": "#002a78",
+        "error": "#ffb4ab",
+        "on-surface-variant": "#c3c6d7",
+        "surface-bright": "#373942",
+        "on-secondary-fixed-variant": "#3a485b",
+        "primary-fixed-dim": "#b4c5ff",
+        "on-error": "#690005",
+        "inverse-surface": "#e1e2ed",
+        "tertiary": "#ffb596",
+        "inverse-primary": "#0053db",
+        "on-background": "#e1e2ed",
+        "on-error-container": "#ffdad6",
+        "surface-variant": "#32343d",
+        "on-secondary": "#233144",
+        "surface-container-low": "#191b23",
+        "on-tertiary": "#581e00",
+        "inverse-on-surface": "#2e3039",
+        "outline": "#8d90a0",
+        "tertiary-fixed-dim": "#ffb596",
+        "surface-tint": "#b4c5ff",
+        "on-surface": "#e1e2ed",
+        "surface-container-highest": "#32343d",
+        "secondary-fixed-dim": "#b9c7df",
+        "primary-container": "#2563eb",
+        "surface-container-high": "#282a32",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-primary-fixed": "#00174b",
+        "on-secondary-fixed": "#0d1c2e",
+        "tertiary-fixed": "#ffdbcd",
+        "surface-container": "#1d1f27",
+        "surface": "#11131b",
+        "outline-variant": "#434655",
+        "on-secondary-container": "#abb9d1",
+        "surface-container-lowest": "#0c0e16",
+        "surface-dim": "#11131b",
+        "secondary-container": "#3c4a5e",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "secondary-fixed": "#d5e3fc"
+      },
+      "fonts": [
+        "Inter",
+        "JetBrains Mono",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Overview",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "icon": "assignment",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "icon": "precision_manufacturing",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "icon": "history",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "icon": "account_circle",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "help",
+          "icon": "help",
+          "action": "navigate",
+          "route": "/help",
+          "expectedBehavior": "navigate:/help"
+        },
+        {
+          "kind": "button",
+          "label": "apps",
+          "icon": "apps",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "General",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Notifications",
+          "icon": null,
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "Storage",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "System Integration",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Initialize Scan",
+          "icon": "play_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Discard Changes",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Apply Configuration",
+          "icon": "save",
+          "action": "form-submit",
+          "expectedBehavior": "validate inputs and submit/apply changes"
+        },
+        {
+          "kind": "button",
+          "label": "compost",
+          "icon": "compost",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "BioControl V2.4 Active",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "Search telemetry...",
+          "type": "text",
+          "placeholder": "Search telemetry...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "checkbox",
+          "type": "checkbox",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "select",
+          "type": "select",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "number",
+          "type": "number",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "compost",
+          "icon": "compost",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "BioControl V2.4 Active",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Overview",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "icon": "assignment",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "icon": "precision_manufacturing",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "icon": "history",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "icon": "account_circle",
+          "route": "#",
+          "active": true
+        }
+      ],
+      "title": "Settings"
+    },
+    "4f57a59c65d947d7811210a04daeb71b": {
+      "screenId": "4f57a59c65d947d7811210a04daeb71b",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "nav",
+          "layout": "flex-col",
+          "classes": [
+            "hidden",
+            "md:flex",
+            "flex-col",
+            "p-md",
+            "z-50",
+            "bg-surface-container-low",
+            "border-r",
+            "border-outline-variant",
+            "h-screen",
+            "w-64"
+          ],
+          "childCount": 8
+        },
+        {
+          "tag": "nav",
+          "layout": "flex-row",
+          "classes": [
+            "md:hidden",
+            "flex",
+            "justify-between",
+            "items-center",
+            "w-full",
+            "px-lg",
+            "h-16",
+            "sticky",
+            "top-0",
+            "z-40"
+          ],
+          "childCount": 2
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "flex-grow",
+            "md:ml-64",
+            "p-container-margin",
+            "md:p-xl",
+            "overflow-y-auto"
+          ],
+          "childCount": 46
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "Primary Action",
+          "classes": [
+            "bg-primary-container",
+            "text-on-primary-container",
+            "font-label-md",
+            "text-label-md",
+            "px-md",
+            "py-sm",
+            "rounded",
+            "hover:bg-primary-container/90",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "gap-xs"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Secondary Action",
+          "classes": [
+            "bg-transparent",
+            "text-primary",
+            "border",
+            "border-outline-variant",
+            "font-label-md",
+            "text-label-md",
+            "px-md",
+            "py-sm",
+            "rounded",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "gap-xs"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Destructive",
+          "classes": [
+            "bg-error-container",
+            "text-on-error-container",
+            "font-label-md",
+            "text-label-md",
+            "px-md",
+            "py-sm",
+            "rounded",
+            "hover:bg-error-container/90",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "gap-xs"
+          ],
+          "icon": "warning",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "BioControl V2.4 Active",
+          "classes": [],
+          "icon": "precision_manufacturing",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#",
+          "expectedRoute": "#"
+        },
+        {
+          "kind": "button",
+          "label": "BioControl Console",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedRoute": "/notifications",
+          "routeInferred": true,
+          "expectedBehavior": "navigate:/notifications"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Enter parameter value...",
+          "placeholder": "Enter parameter value...",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-background",
+            "border",
+            "border-outline-variant",
+            "rounded-lg",
+            "px-sm",
+            "py-sm",
+            "text-on-surface",
+            "font-body-md",
+            "focus:border-primary",
+            "focus:ring-1",
+            "focus:ring-primary",
+            "outline-none",
+            "transition-shadow",
+            "placeholder:text-outline"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Search logs...",
+          "placeholder": "Search logs...",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-background",
+            "border",
+            "border-outline-variant",
+            "rounded-lg",
+            "pl-xl",
+            "pr-sm",
+            "py-sm",
+            "text-on-surface",
+            "font-body-md",
+            "focus:border-primary",
+            "focus:ring-1",
+            "focus:ring-primary",
+            "outline-none",
+            "transition-shadow",
+            "placeholder:text-outline"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "checkbox",
+          "label": "toggle1",
+          "placeholder": "",
+          "name": "toggle1",
+          "classes": [
+            "peer",
+            "sr-only"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Overview",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "assignment",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "precision_manufacturing",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "history",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": null,
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "precision_manufacturing",
+        "dashboard",
+        "assignment",
+        "history",
+        "settings",
+        "notifications",
+        "help",
+        "apps",
+        "warning",
+        "search",
+        "thermostat"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuACISdDGbBASq3euDDod2SbECf8zjhXbAz4EHRfLWef1aoMcCicbKsEDmvq_zbJ_6tdEbMVXPof6VVktzs4ESglpraRfZqq4QT66n5UWCczhWVsjQQtZ4OP2Ozm1pChzNMILadFgE13-eRa4tUEto",
+          "alt": "Operator Profile"
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "on-tertiary-fixed": "#360f00",
+        "primary-fixed": "#dbe1ff",
+        "tertiary-container": "#bc4800",
+        "on-primary-container": "#eeefff",
+        "error-container": "#93000a",
+        "on-tertiary-container": "#ffede6",
+        "primary": "#b4c5ff",
+        "secondary": "#b9c7df",
+        "background": "#11131b",
+        "on-primary": "#002a78",
+        "error": "#ffb4ab",
+        "on-surface-variant": "#c3c6d7",
+        "surface-bright": "#373942",
+        "on-secondary-fixed-variant": "#3a485b",
+        "primary-fixed-dim": "#b4c5ff",
+        "on-error": "#690005",
+        "inverse-surface": "#e1e2ed",
+        "tertiary": "#ffb596",
+        "inverse-primary": "#0053db",
+        "on-background": "#e1e2ed",
+        "on-error-container": "#ffdad6",
+        "surface-variant": "#32343d",
+        "on-secondary": "#233144",
+        "surface-container-low": "#191b23",
+        "on-tertiary": "#581e00",
+        "inverse-on-surface": "#2e3039",
+        "outline": "#8d90a0",
+        "tertiary-fixed-dim": "#ffb596",
+        "surface-tint": "#b4c5ff",
+        "on-surface": "#e1e2ed",
+        "surface-container-highest": "#32343d",
+        "secondary-fixed-dim": "#b9c7df",
+        "primary-container": "#2563eb",
+        "surface-container-high": "#282a32",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-primary-fixed": "#00174b",
+        "on-secondary-fixed": "#0d1c2e",
+        "tertiary-fixed": "#ffdbcd",
+        "surface-container": "#1d1f27",
+        "surface": "#11131b",
+        "outline-variant": "#434655",
+        "on-secondary-container": "#abb9d1",
+        "surface-container-lowest": "#0c0e16",
+        "surface-dim": "#11131b",
+        "secondary-container": "#3c4a5e",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "secondary-fixed": "#d5e3fc"
+      },
+      "fonts": [
+        "Inter",
+        "JetBrains Mono",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Overview",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "icon": "assignment",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "icon": "precision_manufacturing",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "icon": "history",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "icon": null,
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "Primary Action",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Secondary Action",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Destructive",
+          "icon": "warning",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "BioControl V2.4 Active",
+          "icon": "precision_manufacturing",
+          "action": "navigate",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "BioControl Console",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "input",
+          "label": "Enter parameter value...",
+          "type": "text",
+          "placeholder": "Enter parameter value...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "Search logs...",
+          "type": "text",
+          "placeholder": "Search logs...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "toggle1",
+          "type": "checkbox",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "BioControl V2.4 Active",
+          "icon": "precision_manufacturing",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Overview",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "icon": "assignment",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "icon": "precision_manufacturing",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "icon": "history",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "icon": null,
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "BioControl Console",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "active": true
+        }
+      ],
+      "title": "Polished Responsive UI Showcase"
+    },
+    "8e8c821b41f445c6bc4b42642624d05b": {
+      "screenId": "8e8c821b41f445c6bc4b42642624d05b",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "nav",
+          "layout": "flex-col",
+          "classes": [
+            "fixed",
+            "left-0",
+            "top-0",
+            "h-screen",
+            "w-64",
+            "flex",
+            "flex-col",
+            "p-md",
+            "z-50",
+            "bg-surface-container-low"
+          ],
+          "childCount": 8
+        },
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "flex",
+            "justify-between",
+            "items-center",
+            "w-full",
+            "px-lg",
+            "h-16",
+            "sticky",
+            "top-0",
+            "z-40",
+            "bg-surface"
+          ],
+          "childCount": 4
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "flex-1",
+            "p-container-margin",
+            "overflow-y-auto",
+            "bg-background"
+          ],
+          "childCount": 22
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "cursor-pointer",
+            "active:opacity-80",
+            "p-xs",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "help",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "cursor-pointer",
+            "active:opacity-80",
+            "p-xs",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "help",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/help",
+          "expectedRoute": "/help",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "apps",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "cursor-pointer",
+            "active:opacity-80",
+            "p-xs",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "apps",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Export CSV",
+          "classes": [
+            "flex",
+            "items-center",
+            "gap-xs",
+            "px-md",
+            "py-sm",
+            "bg-surface-container-high",
+            "border",
+            "border-outline-variant",
+            "rounded",
+            "text-on-surface",
+            "font-label-md",
+            "text-label-md",
+            "hover:bg-surface-variant",
+            "transition-colors"
+          ],
+          "icon": "download",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Log Entry",
+          "classes": [
+            "flex",
+            "items-center",
+            "gap-xs",
+            "px-md",
+            "py-sm",
+            "bg-primary",
+            "text-on-primary",
+            "rounded",
+            "font-label-md",
+            "text-label-md",
+            "hover:opacity-90",
+            "transition-opacity"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "more_vert",
+          "classes": [
+            "text-on-surface-variant",
+            "opacity-0",
+            "group-hover:opacity-100",
+            "transition-opacity",
+            "hover:text-primary"
+          ],
+          "icon": "more_vert",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "chevron_left",
+          "classes": [
+            "p-[4px]",
+            "rounded",
+            "hover:bg-surface-variant",
+            "text-on-surface-variant",
+            "transition-colors",
+            "disabled:opacity-50"
+          ],
+          "icon": "chevron_left",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "chevron_right",
+          "classes": [
+            "p-[4px]",
+            "rounded",
+            "hover:bg-surface-variant",
+            "text-on-surface",
+            "transition-colors"
+          ],
+          "icon": "chevron_right",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Search logs, IDs...",
+          "placeholder": "Search logs, IDs...",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-surface-container-low",
+            "border",
+            "border-outline-variant",
+            "rounded-lg",
+            "pl-[36px]",
+            "pr-sm",
+            "py-[6px]",
+            "font-body-md",
+            "text-body-md",
+            "text-on-surface",
+            "focus:outline-none",
+            "focus:border-primary",
+            "transition-colors",
+            "placeholder:text-on-surface-variant"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Last 30 Days",
+          "placeholder": "Last 30 Days",
+          "name": "",
+          "classes": [
+            "bg-transparent",
+            "border-none",
+            "focus:ring-0",
+            "p-0",
+            "font-body-md",
+            "text-body-md",
+            "text-on-surface",
+            "w-full",
+            "placeholder:text-on-surface-variant"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "select",
+          "label": "select",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "bg-transparent",
+            "border-none",
+            "focus:ring-0",
+            "p-0",
+            "font-body-md",
+            "text-body-md",
+            "text-on-surface",
+            "w-full",
+            "appearance-none"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Search name...",
+          "placeholder": "Search name...",
+          "name": "",
+          "classes": [
+            "bg-transparent",
+            "border-none",
+            "focus:ring-0",
+            "p-0",
+            "font-body-md",
+            "text-body-md",
+            "text-on-surface",
+            "w-full",
+            "placeholder:text-on-surface-variant"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "science",
+        "dashboard",
+        "assignment",
+        "precision_manufacturing",
+        "history",
+        "settings",
+        "account_circle",
+        "search",
+        "notifications",
+        "help",
+        "apps",
+        "download",
+        "add",
+        "filter_list",
+        "calendar_today",
+        "person",
+        "more_vert",
+        "chevron_left",
+        "chevron_right"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDI5B6rgP54uadda4MXMwAffd3RMfQ5YoH2rxIpjdKPNTQgytfdB-TjKB6ey2Lfa_mySETDv2BphHDmS9W60Uac9dx_R_tQEmq-iO2XjWrqQIY0-9V3R88AcMzwsW2KXSAL_Y9ACvfZAeV4oDC5pv",
+          "alt": "Operator Profile"
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "on-tertiary-fixed": "#360f00",
+        "primary-fixed": "#dbe1ff",
+        "tertiary-container": "#bc4800",
+        "on-primary-container": "#eeefff",
+        "error-container": "#93000a",
+        "on-tertiary-container": "#ffede6",
+        "primary": "#b4c5ff",
+        "secondary": "#b9c7df",
+        "background": "#11131b",
+        "on-primary": "#002a78",
+        "error": "#ffb4ab",
+        "on-surface-variant": "#c3c6d7",
+        "surface-bright": "#373942",
+        "on-secondary-fixed-variant": "#3a485b",
+        "primary-fixed-dim": "#b4c5ff",
+        "on-error": "#690005",
+        "inverse-surface": "#e1e2ed",
+        "tertiary": "#ffb596",
+        "inverse-primary": "#0053db",
+        "on-background": "#e1e2ed",
+        "on-error-container": "#ffdad6",
+        "surface-variant": "#32343d",
+        "on-secondary": "#233144",
+        "surface-container-low": "#191b23",
+        "on-tertiary": "#581e00",
+        "inverse-on-surface": "#2e3039",
+        "outline": "#8d90a0",
+        "tertiary-fixed-dim": "#ffb596",
+        "surface-tint": "#b4c5ff",
+        "on-surface": "#e1e2ed",
+        "surface-container-highest": "#32343d",
+        "secondary-fixed-dim": "#b9c7df",
+        "primary-container": "#2563eb",
+        "surface-container-high": "#282a32",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-primary-fixed": "#00174b",
+        "on-secondary-fixed": "#0d1c2e",
+        "tertiary-fixed": "#ffdbcd",
+        "surface-container": "#1d1f27",
+        "surface": "#11131b",
+        "outline-variant": "#434655",
+        "on-secondary-container": "#abb9d1",
+        "surface-container-lowest": "#0c0e16",
+        "surface-dim": "#11131b",
+        "secondary-container": "#3c4a5e",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "secondary-fixed": "#d5e3fc"
+      },
+      "fonts": [
+        "Inter",
+        "JetBrains Mono",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "help",
+          "icon": "help",
+          "action": "navigate",
+          "route": "/help",
+          "expectedBehavior": "navigate:/help"
+        },
+        {
+          "kind": "button",
+          "label": "apps",
+          "icon": "apps",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Export CSV",
+          "icon": "download",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Log Entry",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "more_vert",
+          "icon": "more_vert",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "chevron_left",
+          "icon": "chevron_left",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "chevron_right",
+          "icon": "chevron_right",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "Search logs, IDs...",
+          "type": "text",
+          "placeholder": "Search logs, IDs...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "Last 30 Days",
+          "type": "text",
+          "placeholder": "Last 30 Days",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "select",
+          "type": "select",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "Search name...",
+          "type": "text",
+          "placeholder": "Search name...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [],
+      "title": "Maintenance Log"
+    },
+    "9fcb216af695499192d34060a834ae8a": {
+      "screenId": "9fcb216af695499192d34060a834ae8a",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "nav",
+          "layout": "flex-col",
+          "classes": [
+            "fixed",
+            "left-0",
+            "top-0",
+            "h-screen",
+            "w-64",
+            "flex",
+            "flex-col",
+            "p-md",
+            "z-50",
+            "bg-surface-container-low"
+          ],
+          "childCount": 3
+        },
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "flex-1",
+            "ml-0",
+            "md:ml-64",
+            "flex",
+            "flex-col",
+            "min-h-screen"
+          ],
+          "childCount": 66
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "p-2",
+            "rounded-full",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "text-on-surface-variant",
+            "cursor-pointer",
+            "active:opacity-80"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "help",
+          "classes": [
+            "p-2",
+            "rounded-full",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "text-on-surface-variant",
+            "cursor-pointer",
+            "active:opacity-80",
+            "hidden",
+            "sm:block"
+          ],
+          "icon": "help",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/help",
+          "expectedRoute": "/help",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "apps",
+          "classes": [
+            "p-2",
+            "rounded-full",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "text-on-surface-variant",
+            "cursor-pointer",
+            "active:opacity-80",
+            "hidden",
+            "sm:block"
+          ],
+          "icon": "apps",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "edit",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-primary"
+          ],
+          "icon": "edit",
+          "action": "edit",
+          "expectedBehavior": "open edit flow or update selected item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Cycle",
+          "classes": [
+            "flex",
+            "items-center",
+            "gap-xs",
+            "text-primary",
+            "font-label-md",
+            "text-label-md",
+            "hover:underline"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Apply Changes",
+          "classes": [
+            "flex-1",
+            "bg-primary",
+            "text-on-primary",
+            "font-label-md",
+            "text-label-md",
+            "py-2",
+            "rounded-lg",
+            "hover:bg-primary-fixed-dim",
+            "transition-colors",
+            "flex",
+            "justify-center",
+            "items-center",
+            "gap-xs"
+          ],
+          "icon": "save",
+          "action": "form-submit",
+          "expectedBehavior": "validate inputs and submit/apply changes"
+        },
+        {
+          "kind": "button",
+          "label": "Discard",
+          "classes": [
+            "flex-1",
+            "border",
+            "border-[#334155]",
+            "text-on-surface",
+            "font-label-md",
+            "text-label-md",
+            "py-2",
+            "rounded-lg",
+            "hover:bg-surface-variant",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "1D",
+          "classes": [
+            "px-3",
+            "py-1",
+            "font-label-md",
+            "text-label-md",
+            "text-on-surface",
+            "bg-[#1E293B]",
+            "rounded",
+            "shadow-sm"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "1W",
+          "classes": [
+            "px-3",
+            "py-1",
+            "font-label-md",
+            "text-label-md",
+            "text-on-surface-variant",
+            "hover:text-on-surface",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "1M",
+          "classes": [
+            "px-3",
+            "py-1",
+            "font-label-md",
+            "text-label-md",
+            "text-on-surface-variant",
+            "hover:text-on-surface",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "BioControl V2.4 Active",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Search equipment, logs...",
+          "placeholder": "Search equipment, logs...",
+          "name": "",
+          "classes": [
+            "bg-surface-container-high",
+            "border",
+            "border-outline-variant",
+            "rounded-lg",
+            "pl-10",
+            "pr-4",
+            "py-1.5",
+            "text-body-sm",
+            "font-body-sm",
+            "focus:border-primary",
+            "focus:ring-1",
+            "focus:ring-primary",
+            "outline-none",
+            "text-on-surface",
+            "w-64",
+            "placeholder-on-surface-variant",
+            "transition-colors"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "number",
+          "label": "number",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-[#0F172A]",
+            "border",
+            "border-[#334155]",
+            "rounded-lg",
+            "px-sm",
+            "py-2",
+            "text-mono-data",
+            "font-mono-data",
+            "text-on-surface",
+            "focus:border-primary",
+            "focus:ring-1",
+            "focus:ring-primary",
+            "outline-none",
+            "transition-colors"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "range",
+          "label": "range",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "w-full",
+            "accent-primary"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "checkbox",
+          "label": "checkbox",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "sr-only",
+            "peer"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Overview",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "assignment",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "precision_manufacturing",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "history",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "account_circle",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "dashboard",
+        "assignment",
+        "precision_manufacturing",
+        "history",
+        "settings",
+        "account_circle",
+        "search",
+        "notifications",
+        "help",
+        "apps",
+        "thermostat",
+        "water_drop",
+        "edit",
+        "add",
+        "save",
+        "arrow_downward",
+        "humidity_mid",
+        "grass",
+        "warning"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuCwXdQtImhAp8P4Z_KEfxnbPfoO3FiqY41yX9nrJF9bF8XpVaoG4cPA5LMkiCDOEkMr2LqI3hMGdIYUk2v-jhkWPQHk3mjBTB5jT1nSuUe39GxCypqS337dsDvSFHgeNj0_T49HP9H8IZvYNj448Q",
+          "alt": "Operator Profile"
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "on-tertiary-fixed": "#360f00",
+        "primary-fixed": "#dbe1ff",
+        "tertiary-container": "#bc4800",
+        "on-primary-container": "#eeefff",
+        "error-container": "#93000a",
+        "on-tertiary-container": "#ffede6",
+        "primary": "#b4c5ff",
+        "secondary": "#b9c7df",
+        "background": "#11131b",
+        "on-primary": "#002a78",
+        "error": "#ffb4ab",
+        "on-surface-variant": "#c3c6d7",
+        "surface-bright": "#373942",
+        "on-secondary-fixed-variant": "#3a485b",
+        "primary-fixed-dim": "#b4c5ff",
+        "on-error": "#690005",
+        "inverse-surface": "#e1e2ed",
+        "tertiary": "#ffb596",
+        "inverse-primary": "#0053db",
+        "on-background": "#e1e2ed",
+        "on-error-container": "#ffdad6",
+        "surface-variant": "#32343d",
+        "on-secondary": "#233144",
+        "surface-container-low": "#191b23",
+        "on-tertiary": "#581e00",
+        "inverse-on-surface": "#2e3039",
+        "outline": "#8d90a0",
+        "tertiary-fixed-dim": "#ffb596",
+        "surface-tint": "#b4c5ff",
+        "on-surface": "#e1e2ed",
+        "surface-container-highest": "#32343d",
+        "secondary-fixed-dim": "#b9c7df",
+        "primary-container": "#2563eb",
+        "surface-container-high": "#282a32",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-primary-fixed": "#00174b",
+        "on-secondary-fixed": "#0d1c2e",
+        "tertiary-fixed": "#ffdbcd",
+        "surface-container": "#1d1f27",
+        "surface": "#11131b",
+        "outline-variant": "#434655",
+        "on-secondary-container": "#abb9d1",
+        "surface-container-lowest": "#0c0e16",
+        "surface-dim": "#11131b",
+        "secondary-container": "#3c4a5e",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "secondary-fixed": "#d5e3fc"
+      },
+      "fonts": [
+        "Inter",
+        "JetBrains Mono",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Overview",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "icon": "assignment",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "icon": "precision_manufacturing",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "icon": "history",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "icon": "account_circle",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "help",
+          "icon": "help",
+          "action": "navigate",
+          "route": "/help",
+          "expectedBehavior": "navigate:/help"
+        },
+        {
+          "kind": "button",
+          "label": "apps",
+          "icon": "apps",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "edit",
+          "icon": "edit",
+          "action": "edit",
+          "expectedBehavior": "open edit flow or update selected item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Cycle",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Apply Changes",
+          "icon": "save",
+          "action": "form-submit",
+          "expectedBehavior": "validate inputs and submit/apply changes"
+        },
+        {
+          "kind": "button",
+          "label": "Discard",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "1D",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "1W",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "1M",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "BioControl V2.4 Active",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "Search equipment, logs...",
+          "type": "text",
+          "placeholder": "Search equipment, logs...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "number",
+          "type": "number",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "range",
+          "type": "range",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "checkbox",
+          "type": "checkbox",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "BioControl V2.4 Active",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Overview",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "icon": "assignment",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "icon": "precision_manufacturing",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "icon": "history",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "icon": "account_circle",
+          "route": "#",
+          "active": true
+        }
+      ],
+      "title": "Greenhouse Ops Data"
+    },
+    "c9e3733cf2aa4ff7a8c9e04abe11c1c8": {
+      "screenId": "c9e3733cf2aa4ff7a8c9e04abe11c1c8",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "nav",
+          "layout": "flex-col",
+          "classes": [
+            "fixed",
+            "left-0",
+            "top-0",
+            "h-screen",
+            "w-64",
+            "flex",
+            "flex-col",
+            "p-md",
+            "z-50",
+            "bg-surface-container-low"
+          ],
+          "childCount": 4
+        },
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "flex",
+            "justify-between",
+            "items-center",
+            "w-full",
+            "px-lg",
+            "h-16",
+            "sticky",
+            "top-0",
+            "z-40",
+            "bg-surface"
+          ],
+          "childCount": 4
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "flex-1",
+            "overflow-y-auto",
+            "flex",
+            "items-center",
+            "justify-center",
+            "p-lg",
+            "relative"
+          ],
+          "childCount": 9
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "w-10",
+            "h-10",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center",
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "cursor-pointer",
+            "active:opacity-80"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "help",
+          "classes": [
+            "w-10",
+            "h-10",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center",
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "cursor-pointer",
+            "active:opacity-80"
+          ],
+          "icon": "help",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/help",
+          "expectedRoute": "/help",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "apps",
+          "classes": [
+            "w-10",
+            "h-10",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center",
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "cursor-pointer",
+            "active:opacity-80"
+          ],
+          "icon": "apps",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Retry",
+          "classes": [
+            "bg-primary-container",
+            "text-on-primary-container",
+            "font-label-md",
+            "text-label-md",
+            "px-lg",
+            "py-sm",
+            "rounded-DEFAULT",
+            "hover:bg-primary",
+            "hover:text-on-primary",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-sm",
+            "active:scale-95",
+            "duration-100",
+            "shadow-md"
+          ],
+          "icon": "sync",
+          "action": "retry",
+          "expectedBehavior": "retry the failed action and show loading/error feedback"
+        },
+        {
+          "kind": "button",
+          "label": "Clear Cache & Reset",
+          "classes": [
+            "bg-transparent",
+            "border",
+            "border-outline",
+            "text-on-surface",
+            "font-label-md",
+            "text-label-md",
+            "px-lg",
+            "py-sm",
+            "rounded-DEFAULT",
+            "hover:bg-surface-variant",
+            "hover:border-outline-variant",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-sm",
+            "active:scale-95",
+            "duration-100"
+          ],
+          "icon": "delete_sweep",
+          "action": "destructive",
+          "expectedBehavior": "perform destructive action with visible feedback or confirmation"
+        },
+        {
+          "kind": "button",
+          "label": "eco",
+          "classes": [],
+          "icon": "eco",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "BioControl V2.4 Active",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Search systems...",
+          "placeholder": "Search systems...",
+          "name": "",
+          "classes": [
+            "bg-transparent",
+            "border-none",
+            "outline-none",
+            "text-on-surface",
+            "font-body-sm",
+            "text-body-sm",
+            "w-full",
+            "placeholder:text-on-surface-variant/50",
+            "focus:ring-0"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Overview",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "assignment",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "precision_manufacturing",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "history",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "account_circle",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "eco",
+        "dashboard",
+        "assignment",
+        "precision_manufacturing",
+        "history",
+        "settings",
+        "account_circle",
+        "menu",
+        "search",
+        "notifications",
+        "help",
+        "apps",
+        "person",
+        "cloud_off",
+        "sync",
+        "delete_sweep",
+        "info"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAcOBFxFImhQ2-TNKFXG-dFo6Z4DsuOTxCyQSSMBSp3cVbZxpXvzRrveUV9BSyD68raZpes_a2dXT0ywv_iHZd1tN-S1vE-M2SXjUkyxyIVRHXke04UA8243EmrbRInIRfiwIn-t33J8CO2r89soq",
+          "alt": "Abstract Data Storage Illustration"
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "on-tertiary-fixed": "#360f00",
+        "primary-fixed": "#dbe1ff",
+        "tertiary-container": "#bc4800",
+        "on-primary-container": "#eeefff",
+        "error-container": "#93000a",
+        "on-tertiary-container": "#ffede6",
+        "primary": "#b4c5ff",
+        "secondary": "#b9c7df",
+        "background": "#11131b",
+        "on-primary": "#002a78",
+        "error": "#ffb4ab",
+        "on-surface-variant": "#c3c6d7",
+        "surface-bright": "#373942",
+        "on-secondary-fixed-variant": "#3a485b",
+        "primary-fixed-dim": "#b4c5ff",
+        "on-error": "#690005",
+        "inverse-surface": "#e1e2ed",
+        "tertiary": "#ffb596",
+        "inverse-primary": "#0053db",
+        "on-background": "#e1e2ed",
+        "on-error-container": "#ffdad6",
+        "surface-variant": "#32343d",
+        "on-secondary": "#233144",
+        "surface-container-low": "#191b23",
+        "on-tertiary": "#581e00",
+        "inverse-on-surface": "#2e3039",
+        "outline": "#8d90a0",
+        "tertiary-fixed-dim": "#ffb596",
+        "surface-tint": "#b4c5ff",
+        "on-surface": "#e1e2ed",
+        "surface-container-highest": "#32343d",
+        "secondary-fixed-dim": "#b9c7df",
+        "primary-container": "#2563eb",
+        "surface-container-high": "#282a32",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-primary-fixed": "#00174b",
+        "on-secondary-fixed": "#0d1c2e",
+        "tertiary-fixed": "#ffdbcd",
+        "surface-container": "#1d1f27",
+        "surface": "#11131b",
+        "outline-variant": "#434655",
+        "on-secondary-container": "#abb9d1",
+        "surface-container-lowest": "#0c0e16",
+        "surface-dim": "#11131b",
+        "secondary-container": "#3c4a5e",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "secondary-fixed": "#d5e3fc"
+      },
+      "fonts": [
+        "Inter",
+        "JetBrains Mono",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Overview",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "icon": "assignment",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "icon": "precision_manufacturing",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "icon": "history",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "icon": "account_circle",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "help",
+          "icon": "help",
+          "action": "navigate",
+          "route": "/help",
+          "expectedBehavior": "navigate:/help"
+        },
+        {
+          "kind": "button",
+          "label": "apps",
+          "icon": "apps",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Retry",
+          "icon": "sync",
+          "action": "retry",
+          "expectedBehavior": "retry the failed action and show loading/error feedback"
+        },
+        {
+          "kind": "button",
+          "label": "Clear Cache & Reset",
+          "icon": "delete_sweep",
+          "action": "destructive",
+          "expectedBehavior": "perform destructive action with visible feedback or confirmation"
+        },
+        {
+          "kind": "button",
+          "label": "eco",
+          "icon": "eco",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "BioControl V2.4 Active",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "Search systems...",
+          "type": "text",
+          "placeholder": "Search systems...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "eco",
+          "icon": "eco",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "BioControl V2.4 Active",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Overview",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "icon": "assignment",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "icon": "precision_manufacturing",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "icon": "history",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "icon": "account_circle",
+          "route": "#",
+          "active": true
+        }
+      ],
+      "title": "Storage Error State"
+    },
+    "e971edb897574ca8819df88d02e95b69": {
+      "screenId": "e971edb897574ca8819df88d02e95b69",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "aside",
+          "layout": "flex-col",
+          "classes": [
+            "fixed",
+            "left-0",
+            "top-0",
+            "h-screen",
+            "w-64",
+            "flex",
+            "flex-col",
+            "p-md",
+            "z-50",
+            "bg-surface-container-low"
+          ],
+          "childCount": 6
+        },
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "flex",
+            "justify-between",
+            "items-center",
+            "w-full",
+            "px-lg",
+            "h-16",
+            "sticky",
+            "top-0",
+            "z-40",
+            "bg-surface"
+          ],
+          "childCount": 5
+        },
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "flex-1",
+            "p-container-margin",
+            "md:p-xl",
+            "flex",
+            "flex-col",
+            "gap-lg",
+            "overflow-y-auto"
+          ],
+          "childCount": 114
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "p-2",
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "rounded-full",
+            "cursor-pointer",
+            "active:opacity-80",
+            "relative"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "help",
+          "classes": [
+            "p-2",
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "rounded-full",
+            "cursor-pointer",
+            "active:opacity-80"
+          ],
+          "icon": "help",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/help",
+          "expectedRoute": "/help",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "apps",
+          "classes": [
+            "p-2",
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "rounded-full",
+            "cursor-pointer",
+            "active:opacity-80"
+          ],
+          "icon": "apps",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Export Log",
+          "classes": [
+            "flex",
+            "items-center",
+            "gap-sm",
+            "px-md",
+            "py-2",
+            "rounded-lg",
+            "border",
+            "border-outline-variant",
+            "hover:bg-surface-container-highest",
+            "transition-colors",
+            "font-label-md",
+            "text-label-md",
+            "text-on-surface"
+          ],
+          "icon": "download",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Log Maintenance",
+          "classes": [
+            "flex",
+            "items-center",
+            "gap-sm",
+            "px-md",
+            "py-2",
+            "rounded-lg",
+            "bg-primary",
+            "text-on-primary",
+            "hover:bg-primary-fixed",
+            "transition-colors",
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Run Diag",
+          "classes": [
+            "flex-1",
+            "py-1.5",
+            "rounded",
+            "border",
+            "border-tertiary",
+            "text-tertiary",
+            "font-label-md",
+            "text-label-md",
+            "hover:bg-tertiary/10",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "more_horiz",
+          "classes": [
+            "px-3",
+            "py-1.5",
+            "rounded",
+            "border",
+            "border-outline-variant",
+            "text-on-surface",
+            "font-label-md",
+            "text-label-md",
+            "hover:bg-surface-variant",
+            "transition-colors"
+          ],
+          "icon": "more_horiz",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Dispatch Tech",
+          "classes": [
+            "flex-1",
+            "py-1.5",
+            "rounded",
+            "bg-error",
+            "text-on-error",
+            "font-label-md",
+            "text-label-md",
+            "hover:opacity-90",
+            "transition-opacity"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "restart_alt",
+          "classes": [
+            "px-3",
+            "py-1.5",
+            "rounded",
+            "border",
+            "border-outline-variant",
+            "text-on-surface",
+            "font-label-md",
+            "text-label-md",
+            "hover:bg-surface-variant",
+            "transition-colors"
+          ],
+          "icon": "restart_alt",
+          "action": "reset",
+          "expectedBehavior": "reset visible value/state, with confirmation if destructive"
+        },
+        {
+          "kind": "button",
+          "label": "View Schedule",
+          "classes": [
+            "flex-1",
+            "py-1.5",
+            "rounded",
+            "border",
+            "border-outline-variant",
+            "text-on-surface",
+            "font-label-md",
+            "text-label-md",
+            "hover:bg-surface-variant",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Calibrate",
+          "classes": [
+            "flex-1",
+            "py-1.5",
+            "rounded",
+            "border",
+            "border-outline-variant",
+            "text-on-surface",
+            "font-label-md",
+            "text-label-md",
+            "hover:bg-surface-variant",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Search parameters or equipment ID...",
+          "placeholder": "Search parameters or equipment ID...",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-surface-container-low",
+            "border",
+            "border-outline-variant",
+            "rounded-lg",
+            "pl-10",
+            "pr-4",
+            "py-2",
+            "font-body-sm",
+            "text-body-sm",
+            "text-on-surface",
+            "focus:outline-none",
+            "focus:border-primary",
+            "focus:ring-1",
+            "focus:ring-primary",
+            "transition-colors",
+            "placeholder-on-surface-variant"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Overview",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "assignment",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "precision_manufacturing",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "history",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "account_circle",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "biotech",
+        "dashboard",
+        "assignment",
+        "precision_manufacturing",
+        "history",
+        "settings",
+        "account_circle",
+        "search",
+        "notifications",
+        "help",
+        "apps",
+        "person",
+        "download",
+        "add",
+        "water_drop",
+        "wb_sunny",
+        "air",
+        "warning",
+        "more_horiz",
+        "water_pump",
+        "error",
+        "restart_alt",
+        "lightbulb",
+        "check_circle"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "on-tertiary-fixed": "#360f00",
+        "primary-fixed": "#dbe1ff",
+        "tertiary-container": "#bc4800",
+        "on-primary-container": "#eeefff",
+        "error-container": "#93000a",
+        "on-tertiary-container": "#ffede6",
+        "primary": "#b4c5ff",
+        "secondary": "#b9c7df",
+        "background": "#11131b",
+        "on-primary": "#002a78",
+        "error": "#ffb4ab",
+        "on-surface-variant": "#c3c6d7",
+        "surface-bright": "#373942",
+        "on-secondary-fixed-variant": "#3a485b",
+        "primary-fixed-dim": "#b4c5ff",
+        "on-error": "#690005",
+        "inverse-surface": "#e1e2ed",
+        "tertiary": "#ffb596",
+        "inverse-primary": "#0053db",
+        "on-background": "#e1e2ed",
+        "on-error-container": "#ffdad6",
+        "surface-variant": "#32343d",
+        "on-secondary": "#233144",
+        "surface-container-low": "#191b23",
+        "on-tertiary": "#581e00",
+        "inverse-on-surface": "#2e3039",
+        "outline": "#8d90a0",
+        "tertiary-fixed-dim": "#ffb596",
+        "surface-tint": "#b4c5ff",
+        "on-surface": "#e1e2ed",
+        "surface-container-highest": "#32343d",
+        "secondary-fixed-dim": "#b9c7df",
+        "primary-container": "#2563eb",
+        "surface-container-high": "#282a32",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-primary-fixed": "#00174b",
+        "on-secondary-fixed": "#0d1c2e",
+        "tertiary-fixed": "#ffdbcd",
+        "surface-container": "#1d1f27",
+        "surface": "#11131b",
+        "outline-variant": "#434655",
+        "on-secondary-container": "#abb9d1",
+        "surface-container-lowest": "#0c0e16",
+        "surface-dim": "#11131b",
+        "secondary-container": "#3c4a5e",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "secondary-fixed": "#d5e3fc"
+      },
+      "fonts": [
+        "Inter",
+        "JetBrains Mono",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col",
+        "gap": "1"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Overview",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "icon": "assignment",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "icon": "precision_manufacturing",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "icon": "history",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "icon": "account_circle",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "help",
+          "icon": "help",
+          "action": "navigate",
+          "route": "/help",
+          "expectedBehavior": "navigate:/help"
+        },
+        {
+          "kind": "button",
+          "label": "apps",
+          "icon": "apps",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Export Log",
+          "icon": "download",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Log Maintenance",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Run Diag",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "more_horiz",
+          "icon": "more_horiz",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Dispatch Tech",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "restart_alt",
+          "icon": "restart_alt",
+          "action": "reset",
+          "expectedBehavior": "reset visible value/state, with confirmation if destructive"
+        },
+        {
+          "kind": "button",
+          "label": "View Schedule",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Calibrate",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "Search parameters or equipment ID...",
+          "type": "text",
+          "placeholder": "Search parameters or equipment ID...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "link",
+          "label": "Overview",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "icon": "assignment",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "icon": "precision_manufacturing",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "icon": "history",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "icon": "account_circle",
+          "route": "#",
+          "active": true
+        }
+      ],
+      "title": "Equipment Status"
+    },
+    "ec62555637eb4dfea11cfecbc0a6c5a2": {
+      "screenId": "ec62555637eb4dfea11cfecbc0a6c5a2",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "nav",
+          "layout": "flex-col",
+          "classes": [
+            "hidden",
+            "md:flex",
+            "fixed",
+            "left-0",
+            "top-0",
+            "h-screen",
+            "w-64",
+            "flex-col",
+            "p-md",
+            "z-50"
+          ],
+          "childCount": 7
+        },
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "flex-1",
+            "flex",
+            "flex-col",
+            "md:ml-64",
+            "w-full",
+            "bg-surface"
+          ],
+          "childCount": 51
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "p-sm",
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "rounded-full",
+            "cursor-pointer",
+            "active:opacity-80",
+            "relative"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "help",
+          "classes": [
+            "p-sm",
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "rounded-full",
+            "cursor-pointer",
+            "active:opacity-80"
+          ],
+          "icon": "help",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/help",
+          "expectedRoute": "/help",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "apps",
+          "classes": [
+            "p-sm",
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "rounded-full",
+            "cursor-pointer",
+            "active:opacity-80"
+          ],
+          "icon": "apps",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "All",
+          "classes": [
+            "px-md",
+            "py-sm",
+            "rounded-DEFAULT",
+            "bg-secondary-container",
+            "text-primary",
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Critical",
+          "classes": [
+            "px-md",
+            "py-sm",
+            "rounded-DEFAULT",
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "font-label-md",
+            "text-label-md",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Warnings",
+          "classes": [
+            "px-md",
+            "py-sm",
+            "rounded-DEFAULT",
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "font-label-md",
+            "text-label-md",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Active",
+          "classes": [
+            "px-md",
+            "py-sm",
+            "rounded-DEFAULT",
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "font-label-md",
+            "text-label-md",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "More Filters",
+          "classes": [
+            "flex",
+            "items-center",
+            "gap-xs",
+            "px-md",
+            "py-sm",
+            "bg-surface-container",
+            "border",
+            "border-outline-variant",
+            "rounded-lg",
+            "text-on-surface",
+            "hover:bg-surface-variant",
+            "transition-colors"
+          ],
+          "icon": "filter_list",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "View Full Logs",
+          "classes": [
+            "px-md",
+            "py-sm",
+            "bg-transparent",
+            "border",
+            "border-[#334155]",
+            "text-on-surface",
+            "font-label-md",
+            "text-label-md",
+            "rounded",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "w-full"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Vent",
+          "classes": [
+            "flex-1",
+            "px-sm",
+            "py-sm",
+            "bg-primary-container",
+            "text-on-primary-container",
+            "font-label-md",
+            "text-label-md",
+            "rounded",
+            "hover:opacity-90",
+            "transition-opacity",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-xs"
+          ],
+          "icon": "air",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Mist",
+          "classes": [
+            "flex-1",
+            "px-sm",
+            "py-sm",
+            "border",
+            "border-[#334155]",
+            "text-on-surface",
+            "font-label-md",
+            "text-label-md",
+            "rounded",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-xs"
+          ],
+          "icon": "water",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Search systems, alerts, logs...",
+          "placeholder": "Search systems, alerts, logs...",
+          "name": "",
+          "classes": [
+            "bg-transparent",
+            "border-none",
+            "focus:ring-0",
+            "text-body-md",
+            "w-full",
+            "text-on-surface",
+            "placeholder-on-surface-variant",
+            "p-0",
+            "h-auto"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "dashboard",
+        "assignment",
+        "precision_manufacturing",
+        "history",
+        "settings",
+        "account_circle",
+        "search",
+        "notifications",
+        "help",
+        "apps",
+        "filter_list",
+        "monitor_heart",
+        "arrow_downward",
+        "warning",
+        "checklist",
+        "bolt",
+        "arrow_upward",
+        "error",
+        "info",
+        "check_circle",
+        "device_thermostat",
+        "water_drop",
+        "light_mode",
+        "air",
+        "water"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuCa0lx7XGbsZUdFaIcf1yY77XDWpyPShAj2jiQIArCTwhbmfHigA9M_mqDQgs75kFkMQJ-ZyinpWAJI-Q8sTes96b-wNlsdNhgqCKxdOCWmIVsOdRQAclY-rphXvWXzRk1O6rH6AssXoaGT1B32yJ",
+          "alt": "Operator Profile"
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "on-tertiary-fixed": "#360f00",
+        "primary-fixed": "#dbe1ff",
+        "tertiary-container": "#bc4800",
+        "on-primary-container": "#eeefff",
+        "error-container": "#93000a",
+        "on-tertiary-container": "#ffede6",
+        "primary": "#b4c5ff",
+        "secondary": "#b9c7df",
+        "background": "#11131b",
+        "on-primary": "#002a78",
+        "error": "#ffb4ab",
+        "on-surface-variant": "#c3c6d7",
+        "surface-bright": "#373942",
+        "on-secondary-fixed-variant": "#3a485b",
+        "primary-fixed-dim": "#b4c5ff",
+        "on-error": "#690005",
+        "inverse-surface": "#e1e2ed",
+        "tertiary": "#ffb596",
+        "inverse-primary": "#0053db",
+        "on-background": "#e1e2ed",
+        "on-error-container": "#ffdad6",
+        "surface-variant": "#32343d",
+        "on-secondary": "#233144",
+        "surface-container-low": "#191b23",
+        "on-tertiary": "#581e00",
+        "inverse-on-surface": "#2e3039",
+        "outline": "#8d90a0",
+        "tertiary-fixed-dim": "#ffb596",
+        "surface-tint": "#b4c5ff",
+        "on-surface": "#e1e2ed",
+        "surface-container-highest": "#32343d",
+        "secondary-fixed-dim": "#b9c7df",
+        "primary-container": "#2563eb",
+        "surface-container-high": "#282a32",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-primary-fixed": "#00174b",
+        "on-secondary-fixed": "#0d1c2e",
+        "tertiary-fixed": "#ffdbcd",
+        "surface-container": "#1d1f27",
+        "surface": "#11131b",
+        "outline-variant": "#434655",
+        "on-secondary-container": "#abb9d1",
+        "surface-container-lowest": "#0c0e16",
+        "surface-dim": "#11131b",
+        "secondary-container": "#3c4a5e",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "secondary-fixed": "#d5e3fc"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Inter",
+        "JetBrains Mono"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "help",
+          "icon": "help",
+          "action": "navigate",
+          "route": "/help",
+          "expectedBehavior": "navigate:/help"
+        },
+        {
+          "kind": "button",
+          "label": "apps",
+          "icon": "apps",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "All",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Critical",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Warnings",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Active",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "More Filters",
+          "icon": "filter_list",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "View Full Logs",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Vent",
+          "icon": "air",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Mist",
+          "icon": "water",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "Search systems, alerts, logs...",
+          "type": "text",
+          "placeholder": "Search systems, alerts, logs...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [],
+      "title": "Filtered Overview"
+    },
+    "ece6d64aa8aa4b799c522608116e7b08": {
+      "screenId": "ece6d64aa8aa4b799c522608116e7b08",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "aside",
+          "layout": "flex-col",
+          "classes": [
+            "hidden",
+            "md:flex",
+            "flex-col",
+            "fixed",
+            "left-0",
+            "top-0",
+            "h-screen",
+            "w-64",
+            "p-md",
+            "z-50"
+          ],
+          "childCount": 2
+        },
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "md:hidden",
+            "flex",
+            "justify-between",
+            "items-center",
+            "w-full",
+            "px-lg",
+            "h-16",
+            "sticky",
+            "top-0",
+            "z-40"
+          ],
+          "childCount": 2
+        },
+        {
+          "tag": "header",
+          "layout": "block",
+          "classes": [
+            "hidden",
+            "md:flex",
+            "justify-between",
+            "items-center",
+            "w-full",
+            "px-lg",
+            "h-16",
+            "sticky",
+            "top-0",
+            "z-40"
+          ],
+          "childCount": 4
+        },
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "flex-1",
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "p-container-margin",
+            "bg-background",
+            "relative",
+            "overflow-hidden"
+          ],
+          "childCount": 7
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "Create First Task",
+          "classes": [
+            "w-full",
+            "bg-primary-container",
+            "text-on-primary-container",
+            "font-label-md",
+            "text-label-md",
+            "py-md",
+            "px-lg",
+            "rounded-lg",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-sm",
+            "hover:bg-inverse-primary",
+            "transition-colors",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-background"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "View Completed Log",
+          "classes": [
+            "w-full",
+            "bg-transparent",
+            "text-on-surface",
+            "border",
+            "border-outline-variant",
+            "font-label-md",
+            "text-label-md",
+            "py-md",
+            "px-lg",
+            "rounded-lg",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-sm",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "focus:outline-none"
+          ],
+          "icon": "history",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#",
+          "expectedRoute": "#"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Search tasks...",
+          "placeholder": "Search tasks...",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-surface-container-low",
+            "border",
+            "border-outline-variant",
+            "rounded-lg",
+            "py-xs",
+            "pl-8",
+            "pr-sm",
+            "font-body-sm",
+            "text-body-sm",
+            "text-on-surface",
+            "focus:outline-none",
+            "focus:border-primary",
+            "transition-colors"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Overview",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "assignment",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "precision_manufacturing",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "history",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "account_circle",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "dashboard",
+        "assignment",
+        "precision_manufacturing",
+        "history",
+        "settings",
+        "account_circle",
+        "menu",
+        "notifications",
+        "search",
+        "help",
+        "apps",
+        "rule",
+        "check",
+        "add"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDXrOT4BZpC7HikhNiSqANhH09aY5ilM8vbOkvC-aW-L1PVt375gj3udY0rRymuOl9ojFo1pA7fbxpo7gNIGA6BJXrdDkAYrtFdFbUPyXkR7AsfaSrb0_jmQ87Q8VxNponyDxapBNIQAAwhLr16fv",
+          "alt": "Operator Profile"
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuCc-fy7vgLCy3Nhfc5wkf8lN9X0xVz1izyKJT-1-HJLLEm7VqV9G1Wk5PxWU6Z8-InAE7BmMcydYJwHjDX_FDctxw4jeyK-dFO3Nh8E6FwPSFTOkpUgMP78Z2ZYzfGLw9QrSEyFsiBirKQVWqrPCL",
+          "alt": "Operator Profile"
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "on-tertiary-fixed": "#360f00",
+        "primary-fixed": "#dbe1ff",
+        "tertiary-container": "#bc4800",
+        "on-primary-container": "#eeefff",
+        "error-container": "#93000a",
+        "on-tertiary-container": "#ffede6",
+        "primary": "#b4c5ff",
+        "secondary": "#b9c7df",
+        "background": "#11131b",
+        "on-primary": "#002a78",
+        "error": "#ffb4ab",
+        "on-surface-variant": "#c3c6d7",
+        "surface-bright": "#373942",
+        "on-secondary-fixed-variant": "#3a485b",
+        "primary-fixed-dim": "#b4c5ff",
+        "on-error": "#690005",
+        "inverse-surface": "#e1e2ed",
+        "tertiary": "#ffb596",
+        "inverse-primary": "#0053db",
+        "on-background": "#e1e2ed",
+        "on-error-container": "#ffdad6",
+        "surface-variant": "#32343d",
+        "on-secondary": "#233144",
+        "surface-container-low": "#191b23",
+        "on-tertiary": "#581e00",
+        "inverse-on-surface": "#2e3039",
+        "outline": "#8d90a0",
+        "tertiary-fixed-dim": "#ffb596",
+        "surface-tint": "#b4c5ff",
+        "on-surface": "#e1e2ed",
+        "surface-container-highest": "#32343d",
+        "secondary-fixed-dim": "#b9c7df",
+        "primary-container": "#2563eb",
+        "surface-container-high": "#282a32",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-primary-fixed": "#00174b",
+        "on-secondary-fixed": "#0d1c2e",
+        "tertiary-fixed": "#ffdbcd",
+        "surface-container": "#1d1f27",
+        "surface": "#11131b",
+        "outline-variant": "#434655",
+        "on-secondary-container": "#abb9d1",
+        "surface-container-lowest": "#0c0e16",
+        "surface-dim": "#11131b",
+        "secondary-container": "#3c4a5e",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "secondary-fixed": "#d5e3fc"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Inter",
+        "JetBrains Mono"
+      ],
+      "layoutHints": {
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Overview",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "icon": "assignment",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "icon": "precision_manufacturing",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "icon": "history",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "icon": "account_circle",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "Create First Task",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "View Completed Log",
+          "icon": "history",
+          "action": "navigate",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "input",
+          "label": "Search tasks...",
+          "type": "text",
+          "placeholder": "Search tasks...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "link",
+          "label": "Overview",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "icon": "assignment",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "icon": "precision_manufacturing",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "icon": "history",
+          "route": "#",
+          "active": true
+        }
+      ],
+      "title": "Empty State"
+    },
+    "f3a6fa252912428193a1887eeeb7d7a2": {
+      "screenId": "f3a6fa252912428193a1887eeeb7d7a2",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "nav",
+          "layout": "flex-col",
+          "classes": [
+            "fixed",
+            "left-0",
+            "top-0",
+            "h-screen",
+            "w-64",
+            "flex",
+            "flex-col",
+            "p-md",
+            "z-50",
+            "bg-surface-container-low"
+          ],
+          "childCount": 5
+        },
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "ml-64",
+            "flex-1",
+            "flex",
+            "flex-col",
+            "h-screen",
+            "relative"
+          ],
+          "childCount": 68
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "p-sm",
+            "rounded-full",
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "cursor-pointer",
+            "active:opacity-80",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "help",
+          "classes": [
+            "p-sm",
+            "rounded-full",
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "cursor-pointer",
+            "active:opacity-80",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "help",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/help",
+          "expectedRoute": "/help",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "apps",
+          "classes": [
+            "p-sm",
+            "rounded-full",
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "cursor-pointer",
+            "active:opacity-80",
+            "flex",
+            "items-center",
+            "justify-center",
+            "mr-sm"
+          ],
+          "icon": "apps",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Board",
+          "classes": [
+            "px-md",
+            "py-xs",
+            "rounded",
+            "bg-surface-variant",
+            "text-on-surface",
+            "font-label-md",
+            "text-label-md",
+            "shadow-sm"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "List",
+          "classes": [
+            "px-md",
+            "py-xs",
+            "rounded",
+            "text-on-surface-variant",
+            "hover:text-on-surface",
+            "font-label-md",
+            "text-label-md",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "New Task",
+          "classes": [
+            "bg-primary",
+            "text-on-primary",
+            "font-label-md",
+            "text-label-md",
+            "px-md",
+            "py-sm",
+            "rounded",
+            "flex",
+            "items-center",
+            "gap-xs",
+            "hover:bg-primary-fixed",
+            "transition-colors",
+            "shadow-sm"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "more_horiz",
+          "classes": [
+            "text-outline",
+            "hover:text-on-surface",
+            "opacity-0",
+            "group-hover:opacity-100",
+            "transition-opacity"
+          ],
+          "icon": "more_horiz",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "eco",
+          "classes": [],
+          "icon": "eco",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "BioControl V2.4 Active",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Search tasks, equipment ID...",
+          "placeholder": "Search tasks, equipment ID...",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-surface-container-high",
+            "border",
+            "border-outline-variant",
+            "rounded",
+            "py-sm",
+            "pl-xl",
+            "pr-sm",
+            "font-body-sm",
+            "text-body-sm",
+            "text-on-surface",
+            "placeholder:text-outline",
+            "focus:outline-none",
+            "focus:border-primary",
+            "focus:ring-1",
+            "focus:ring-primary",
+            "transition-colors"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Overview",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "assignment",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "precision_manufacturing",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "history",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "account_circle",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "eco",
+        "dashboard",
+        "assignment",
+        "precision_manufacturing",
+        "history",
+        "settings",
+        "account_circle",
+        "search",
+        "notifications",
+        "help",
+        "apps",
+        "add",
+        "more_horiz",
+        "calendar_today",
+        "schedule",
+        "policy",
+        "verified_user",
+        "check_circle"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDvpbev2kC13Ho69MbmhTnDjdd2K-uT6Xl3EZYBiXDlYQr1lOUCDalZesNRrnLcKNQijqvm246kl847CIZooHh1b4i6NZoCuIawxUC8wpQBmu5ubQY-hFtJOOdMaXhEEG-_tZXM8cHHqZ2pI8qUkE",
+          "alt": "Operator Profile"
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuCmiObG8nuUrZ9NCMg2bBlPgyxTyV9Khd7Vi4lflzWOwR_Fe19hA4VoCtWs96kITW3YzlwsQZYXcx2PXafPz1DaZ7ZSTfJV06AeOThzAKgQYhLOWOUVEqFbTm5lZ4XA6Brr5zDzwxghH1J9vriqDB",
+          "alt": "Tech"
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDSa4GfXf-uislbaXgn7fVc8atxH5_WCPJ93xOjxF-yZmjdTlkwCEZtO8Lqd9VCRehPFsXMi-Hv1yY87NOzRGa2IlChan_JDuBv_b6Qv9jSbwmtD5EgjEPoC4s_4cEcI4BckmdP1-cUWpbSPSluK5",
+          "alt": "Operator Profile"
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "on-tertiary-fixed": "#360f00",
+        "primary-fixed": "#dbe1ff",
+        "tertiary-container": "#bc4800",
+        "on-primary-container": "#eeefff",
+        "error-container": "#93000a",
+        "on-tertiary-container": "#ffede6",
+        "primary": "#b4c5ff",
+        "secondary": "#b9c7df",
+        "background": "#11131b",
+        "on-primary": "#002a78",
+        "error": "#ffb4ab",
+        "on-surface-variant": "#c3c6d7",
+        "surface-bright": "#373942",
+        "on-secondary-fixed-variant": "#3a485b",
+        "primary-fixed-dim": "#b4c5ff",
+        "on-error": "#690005",
+        "inverse-surface": "#e1e2ed",
+        "tertiary": "#ffb596",
+        "inverse-primary": "#0053db",
+        "on-background": "#e1e2ed",
+        "on-error-container": "#ffdad6",
+        "surface-variant": "#32343d",
+        "on-secondary": "#233144",
+        "surface-container-low": "#191b23",
+        "on-tertiary": "#581e00",
+        "inverse-on-surface": "#2e3039",
+        "outline": "#8d90a0",
+        "tertiary-fixed-dim": "#ffb596",
+        "surface-tint": "#b4c5ff",
+        "on-surface": "#e1e2ed",
+        "surface-container-highest": "#32343d",
+        "secondary-fixed-dim": "#b9c7df",
+        "primary-container": "#2563eb",
+        "surface-container-high": "#282a32",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-primary-fixed": "#00174b",
+        "on-secondary-fixed": "#0d1c2e",
+        "tertiary-fixed": "#ffdbcd",
+        "surface-container": "#1d1f27",
+        "surface": "#11131b",
+        "outline-variant": "#434655",
+        "on-secondary-container": "#abb9d1",
+        "surface-container-lowest": "#0c0e16",
+        "surface-dim": "#11131b",
+        "secondary-container": "#3c4a5e",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "secondary-fixed": "#d5e3fc"
+      },
+      "fonts": [
+        "Inter",
+        "JetBrains Mono",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Overview",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "icon": "assignment",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "icon": "precision_manufacturing",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "icon": "history",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "icon": "account_circle",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "help",
+          "icon": "help",
+          "action": "navigate",
+          "route": "/help",
+          "expectedBehavior": "navigate:/help"
+        },
+        {
+          "kind": "button",
+          "label": "apps",
+          "icon": "apps",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Board",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "List",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "New Task",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "more_horiz",
+          "icon": "more_horiz",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "eco",
+          "icon": "eco",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "BioControl V2.4 Active",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "Search tasks, equipment ID...",
+          "type": "text",
+          "placeholder": "Search tasks, equipment ID...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "eco",
+          "icon": "eco",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "BioControl V2.4 Active",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Overview",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Task Board",
+          "icon": "assignment",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Equipment",
+          "icon": "precision_manufacturing",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Maintenance Log",
+          "icon": "history",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "icon": "account_circle",
+          "route": "#",
+          "active": true
+        }
+      ],
+      "title": "Task Board"
+    }
+  }
+}
