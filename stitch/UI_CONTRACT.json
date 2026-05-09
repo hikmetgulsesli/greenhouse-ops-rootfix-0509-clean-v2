@@ -1,0 +1,1905 @@
+[
+  {
+    "screenId": "c9e3733cf2aa4ff7a8c9e04abe11c1c8",
+    "screenTitle": "Storage Error State",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Overview",
+        "href": "#",
+        "line": 128
+      },
+      {
+        "type": "link",
+        "label": "Task Board",
+        "href": "#",
+        "line": 132
+      },
+      {
+        "type": "link",
+        "label": "Equipment",
+        "href": "#",
+        "line": 136
+      },
+      {
+        "type": "link",
+        "label": "Maintenance Log",
+        "href": "#",
+        "line": 140
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 144
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 148
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 168
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 171
+      },
+      {
+        "type": "button",
+        "label": "apps",
+        "line": 174
+      },
+      {
+        "type": "button",
+        "label": "Retry",
+        "line": 211
+      },
+      {
+        "type": "button",
+        "label": "Clear Cache &amp; Reset",
+        "line": 215
+      },
+      {
+        "type": "input",
+        "label": "Search systems...",
+        "inputType": "text",
+        "placeholder": "Search systems...",
+        "line": 164
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Overview",
+        "href": "#",
+        "line": 128
+      },
+      {
+        "type": "link",
+        "label": "Task Board",
+        "href": "#",
+        "line": 132
+      },
+      {
+        "type": "link",
+        "label": "Equipment",
+        "href": "#",
+        "line": 136
+      },
+      {
+        "type": "link",
+        "label": "Maintenance Log",
+        "href": "#",
+        "line": 140
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 144
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 148
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 168
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 171
+      },
+      {
+        "type": "button",
+        "label": "apps",
+        "line": 174
+      },
+      {
+        "type": "button",
+        "label": "Retry",
+        "line": 211
+      },
+      {
+        "type": "button",
+        "label": "Clear Cache &amp; Reset",
+        "line": 215
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search systems...",
+        "inputType": "text",
+        "placeholder": "Search systems...",
+        "line": 164
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 12,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "ec62555637eb4dfea11cfecbc0a6c5a2",
+    "screenTitle": "Filtered Overview",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 154
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 158
+      },
+      {
+        "type": "button",
+        "label": "apps",
+        "line": 161
+      },
+      {
+        "type": "button",
+        "label": "All",
+        "line": 179
+      },
+      {
+        "type": "button",
+        "label": "Critical",
+        "line": 180
+      },
+      {
+        "type": "button",
+        "label": "Warnings",
+        "line": 181
+      },
+      {
+        "type": "button",
+        "label": "Active",
+        "line": 182
+      },
+      {
+        "type": "button",
+        "label": "More Filters",
+        "line": 184
+      },
+      {
+        "type": "button",
+        "label": "View Full Logs",
+        "line": 306
+      },
+      {
+        "type": "button",
+        "label": "Vent",
+        "line": 359
+      },
+      {
+        "type": "button",
+        "label": "Mist",
+        "line": 362
+      },
+      {
+        "type": "input",
+        "label": "Search systems, alerts, logs...",
+        "inputType": "text",
+        "placeholder": "Search systems, alerts, logs...",
+        "line": 151
+      }
+    ],
+    "navigation": [],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 154
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 158
+      },
+      {
+        "type": "button",
+        "label": "apps",
+        "line": 161
+      },
+      {
+        "type": "button",
+        "label": "All",
+        "line": 179
+      },
+      {
+        "type": "button",
+        "label": "Critical",
+        "line": 180
+      },
+      {
+        "type": "button",
+        "label": "Warnings",
+        "line": 181
+      },
+      {
+        "type": "button",
+        "label": "Active",
+        "line": 182
+      },
+      {
+        "type": "button",
+        "label": "More Filters",
+        "line": 184
+      },
+      {
+        "type": "button",
+        "label": "View Full Logs",
+        "line": 306
+      },
+      {
+        "type": "button",
+        "label": "Vent",
+        "line": 359
+      },
+      {
+        "type": "button",
+        "label": "Mist",
+        "line": 362
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search systems, alerts, logs...",
+        "inputType": "text",
+        "placeholder": "Search systems, alerts, logs...",
+        "line": 151
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 12,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "e971edb897574ca8819df88d02e95b69",
+    "screenTitle": "Equipment Status",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Overview",
+        "href": "#",
+        "line": 131
+      },
+      {
+        "type": "link",
+        "label": "Task Board",
+        "href": "#",
+        "line": 135
+      },
+      {
+        "type": "link",
+        "label": "Equipment",
+        "href": "#",
+        "line": 140
+      },
+      {
+        "type": "link",
+        "label": "Maintenance Log",
+        "href": "#",
+        "line": 144
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 149
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 153
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 172
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 176
+      },
+      {
+        "type": "button",
+        "label": "apps",
+        "line": 179
+      },
+      {
+        "type": "button",
+        "label": "Export Log",
+        "line": 196
+      },
+      {
+        "type": "button",
+        "label": "Log Maintenance",
+        "line": 200
+      },
+      {
+        "type": "button",
+        "label": "Run Diag",
+        "line": 334
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 335
+      },
+      {
+        "type": "button",
+        "label": "Dispatch Tech",
+        "line": 371
+      },
+      {
+        "type": "button",
+        "label": "restart_alt",
+        "line": 372
+      },
+      {
+        "type": "button",
+        "label": "View Schedule",
+        "line": 413
+      },
+      {
+        "type": "button",
+        "label": "Calibrate",
+        "line": 454
+      },
+      {
+        "type": "input",
+        "label": "Search parameters or equipment ID...",
+        "inputType": "text",
+        "placeholder": "Search parameters or equipment ID...",
+        "line": 167
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Overview",
+        "href": "#",
+        "line": 131
+      },
+      {
+        "type": "link",
+        "label": "Task Board",
+        "href": "#",
+        "line": 135
+      },
+      {
+        "type": "link",
+        "label": "Equipment",
+        "href": "#",
+        "line": 140
+      },
+      {
+        "type": "link",
+        "label": "Maintenance Log",
+        "href": "#",
+        "line": 144
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 149
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 153
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 172
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 176
+      },
+      {
+        "type": "button",
+        "label": "apps",
+        "line": 179
+      },
+      {
+        "type": "button",
+        "label": "Export Log",
+        "line": 196
+      },
+      {
+        "type": "button",
+        "label": "Log Maintenance",
+        "line": 200
+      },
+      {
+        "type": "button",
+        "label": "Run Diag",
+        "line": 334
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 335
+      },
+      {
+        "type": "button",
+        "label": "Dispatch Tech",
+        "line": 371
+      },
+      {
+        "type": "button",
+        "label": "restart_alt",
+        "line": 372
+      },
+      {
+        "type": "button",
+        "label": "View Schedule",
+        "line": 413
+      },
+      {
+        "type": "button",
+        "label": "Calibrate",
+        "line": 454
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search parameters or equipment ID...",
+        "inputType": "text",
+        "placeholder": "Search parameters or equipment ID...",
+        "line": 167
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 18,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "0b52584bb92b452e972d7bbefa1d6187",
+    "screenTitle": "Profile/Account",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Overview",
+        "href": "#",
+        "line": 115
+      },
+      {
+        "type": "link",
+        "label": "Task Board",
+        "href": "#",
+        "line": 121
+      },
+      {
+        "type": "link",
+        "label": "Equipment",
+        "href": "#",
+        "line": 127
+      },
+      {
+        "type": "link",
+        "label": "Maintenance Log",
+        "href": "#",
+        "line": 133
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 139
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 145
+      },
+      {
+        "type": "button",
+        "label": "Update Photo",
+        "line": 187
+      },
+      {
+        "type": "button",
+        "label": "Update",
+        "line": 221
+      },
+      {
+        "type": "button",
+        "label": "End Session",
+        "line": 250
+      },
+      {
+        "type": "input",
+        "label": "email",
+        "inputType": "email",
+        "line": 211
+      },
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 215
+      },
+      {
+        "type": "input",
+        "label": "New Password",
+        "inputType": "password",
+        "placeholder": "New Password",
+        "line": 220
+      },
+      {
+        "type": "form",
+        "label": "form",
+        "line": 208
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Overview",
+        "href": "#",
+        "line": 115
+      },
+      {
+        "type": "link",
+        "label": "Task Board",
+        "href": "#",
+        "line": 121
+      },
+      {
+        "type": "link",
+        "label": "Equipment",
+        "href": "#",
+        "line": 127
+      },
+      {
+        "type": "link",
+        "label": "Maintenance Log",
+        "href": "#",
+        "line": 133
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 139
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 145
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Update Photo",
+        "line": 187
+      },
+      {
+        "type": "button",
+        "label": "Update",
+        "line": 221
+      },
+      {
+        "type": "button",
+        "label": "End Session",
+        "line": 250
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "email",
+        "inputType": "email",
+        "line": 211
+      },
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 215
+      },
+      {
+        "type": "input",
+        "label": "New Password",
+        "inputType": "password",
+        "placeholder": "New Password",
+        "line": 220
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 13,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "4f57a59c65d947d7811210a04daeb71b",
+    "screenTitle": "Polished Responsive UI Showcase",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Overview",
+        "href": "#",
+        "line": 118
+      },
+      {
+        "type": "link",
+        "label": "Task Board",
+        "href": "#",
+        "line": 124
+      },
+      {
+        "type": "link",
+        "label": "Equipment",
+        "href": "#",
+        "line": 130
+      },
+      {
+        "type": "link",
+        "label": "Maintenance Log",
+        "href": "#",
+        "line": 136
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 142
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 148
+      },
+      {
+        "type": "button",
+        "label": "Primary Action",
+        "line": 220
+      },
+      {
+        "type": "button",
+        "label": "Secondary Action",
+        "line": 223
+      },
+      {
+        "type": "button",
+        "label": "Destructive",
+        "line": 226
+      },
+      {
+        "type": "input",
+        "label": "Enter parameter value...",
+        "inputType": "text",
+        "placeholder": "Enter parameter value...",
+        "line": 253
+      },
+      {
+        "type": "input",
+        "label": "Search logs...",
+        "inputType": "text",
+        "placeholder": "Search logs...",
+        "line": 259
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 265
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Overview",
+        "href": "#",
+        "line": 118
+      },
+      {
+        "type": "link",
+        "label": "Task Board",
+        "href": "#",
+        "line": 124
+      },
+      {
+        "type": "link",
+        "label": "Equipment",
+        "href": "#",
+        "line": 130
+      },
+      {
+        "type": "link",
+        "label": "Maintenance Log",
+        "href": "#",
+        "line": 136
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 142
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 148
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Primary Action",
+        "line": 220
+      },
+      {
+        "type": "button",
+        "label": "Secondary Action",
+        "line": 223
+      },
+      {
+        "type": "button",
+        "label": "Destructive",
+        "line": 226
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Enter parameter value...",
+        "inputType": "text",
+        "placeholder": "Enter parameter value...",
+        "line": 253
+      },
+      {
+        "type": "input",
+        "label": "Search logs...",
+        "inputType": "text",
+        "placeholder": "Search logs...",
+        "line": 259
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 265
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 12,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "ece6d64aa8aa4b799c522608116e7b08",
+    "screenTitle": "Empty State",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Overview",
+        "href": "#",
+        "line": 116
+      },
+      {
+        "type": "link",
+        "label": "Task Board",
+        "href": "#",
+        "line": 120
+      },
+      {
+        "type": "link",
+        "label": "Equipment",
+        "href": "#",
+        "line": 124
+      },
+      {
+        "type": "link",
+        "label": "Maintenance Log",
+        "href": "#",
+        "line": 128
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 134
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 138
+      },
+      {
+        "type": "button",
+        "label": "Create First Task",
+        "line": 189
+      },
+      {
+        "type": "button",
+        "label": "View Completed Log",
+        "line": 193
+      },
+      {
+        "type": "input",
+        "label": "Search tasks...",
+        "inputType": "text",
+        "placeholder": "Search tasks...",
+        "line": 162
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Overview",
+        "href": "#",
+        "line": 116
+      },
+      {
+        "type": "link",
+        "label": "Task Board",
+        "href": "#",
+        "line": 120
+      },
+      {
+        "type": "link",
+        "label": "Equipment",
+        "href": "#",
+        "line": 124
+      },
+      {
+        "type": "link",
+        "label": "Maintenance Log",
+        "href": "#",
+        "line": 128
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 134
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 138
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Create First Task",
+        "line": 189
+      },
+      {
+        "type": "button",
+        "label": "View Completed Log",
+        "line": 193
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search tasks...",
+        "inputType": "text",
+        "placeholder": "Search tasks...",
+        "line": 162
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 9,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "8e8c821b41f445c6bc4b42642624d05b",
+    "screenTitle": "Maintenance Log",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 163
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 166
+      },
+      {
+        "type": "button",
+        "label": "apps",
+        "line": 169
+      },
+      {
+        "type": "button",
+        "label": "Export CSV",
+        "line": 186
+      },
+      {
+        "type": "button",
+        "label": "Log Entry",
+        "line": 190
+      },
+      {
+        "type": "button",
+        "label": "more_vert",
+        "line": 261
+      },
+      {
+        "type": "button",
+        "label": "more_vert",
+        "line": 278
+      },
+      {
+        "type": "button",
+        "label": "more_vert",
+        "line": 295
+      },
+      {
+        "type": "button",
+        "label": "more_vert",
+        "line": 312
+      },
+      {
+        "type": "button",
+        "label": "more_vert",
+        "line": 329
+      },
+      {
+        "type": "button",
+        "label": "chevron_left",
+        "line": 341
+      },
+      {
+        "type": "button",
+        "label": "chevron_right",
+        "line": 344
+      },
+      {
+        "type": "input",
+        "label": "Search logs, IDs...",
+        "inputType": "text",
+        "placeholder": "Search logs, IDs...",
+        "line": 158
+      },
+      {
+        "type": "input",
+        "label": "Last 30 Days",
+        "inputType": "text",
+        "placeholder": "Last 30 Days",
+        "line": 208
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 216
+      },
+      {
+        "type": "input",
+        "label": "Search name...",
+        "inputType": "text",
+        "placeholder": "Search name...",
+        "line": 229
+      }
+    ],
+    "navigation": [],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 163
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 166
+      },
+      {
+        "type": "button",
+        "label": "apps",
+        "line": 169
+      },
+      {
+        "type": "button",
+        "label": "Export CSV",
+        "line": 186
+      },
+      {
+        "type": "button",
+        "label": "Log Entry",
+        "line": 190
+      },
+      {
+        "type": "button",
+        "label": "more_vert",
+        "line": 261
+      },
+      {
+        "type": "button",
+        "label": "more_vert",
+        "line": 278
+      },
+      {
+        "type": "button",
+        "label": "more_vert",
+        "line": 295
+      },
+      {
+        "type": "button",
+        "label": "more_vert",
+        "line": 312
+      },
+      {
+        "type": "button",
+        "label": "more_vert",
+        "line": 329
+      },
+      {
+        "type": "button",
+        "label": "chevron_left",
+        "line": 341
+      },
+      {
+        "type": "button",
+        "label": "chevron_right",
+        "line": 344
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search logs, IDs...",
+        "inputType": "text",
+        "placeholder": "Search logs, IDs...",
+        "line": 158
+      },
+      {
+        "type": "input",
+        "label": "Last 30 Days",
+        "inputType": "text",
+        "placeholder": "Last 30 Days",
+        "line": 208
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 216
+      },
+      {
+        "type": "input",
+        "label": "Search name...",
+        "inputType": "text",
+        "placeholder": "Search name...",
+        "line": 229
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 16,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "40c38d1aab22466dbbf1dd81463ef584",
+    "screenTitle": "Settings",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Overview",
+        "href": "#",
+        "line": 149
+      },
+      {
+        "type": "link",
+        "label": "Task Board",
+        "href": "#",
+        "line": 156
+      },
+      {
+        "type": "link",
+        "label": "Equipment",
+        "href": "#",
+        "line": 163
+      },
+      {
+        "type": "link",
+        "label": "Maintenance Log",
+        "href": "#",
+        "line": 170
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 177
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 184
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 206
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 211
+      },
+      {
+        "type": "button",
+        "label": "apps",
+        "line": 215
+      },
+      {
+        "type": "button",
+        "label": "General",
+        "line": 234
+      },
+      {
+        "type": "button",
+        "label": "Notifications",
+        "line": 238
+      },
+      {
+        "type": "button",
+        "label": "Storage",
+        "line": 241
+      },
+      {
+        "type": "button",
+        "label": "System Integration",
+        "line": 244
+      },
+      {
+        "type": "button",
+        "label": "Initialize Scan",
+        "line": 364
+      },
+      {
+        "type": "button",
+        "label": "Discard Changes",
+        "line": 374
+      },
+      {
+        "type": "button",
+        "label": "Apply Configuration",
+        "line": 377
+      },
+      {
+        "type": "input",
+        "label": "Search telemetry...",
+        "inputType": "text",
+        "placeholder": "Search telemetry...",
+        "line": 200
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 267
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 279
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 291
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 306
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 315
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 323
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 345
+      },
+      {
+        "type": "input",
+        "label": "number",
+        "inputType": "number",
+        "line": 352
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Overview",
+        "href": "#",
+        "line": 149
+      },
+      {
+        "type": "link",
+        "label": "Task Board",
+        "href": "#",
+        "line": 156
+      },
+      {
+        "type": "link",
+        "label": "Equipment",
+        "href": "#",
+        "line": 163
+      },
+      {
+        "type": "link",
+        "label": "Maintenance Log",
+        "href": "#",
+        "line": 170
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 177
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 184
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 206
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 211
+      },
+      {
+        "type": "button",
+        "label": "apps",
+        "line": 215
+      },
+      {
+        "type": "button",
+        "label": "General",
+        "line": 234
+      },
+      {
+        "type": "button",
+        "label": "Notifications",
+        "line": 238
+      },
+      {
+        "type": "button",
+        "label": "Storage",
+        "line": 241
+      },
+      {
+        "type": "button",
+        "label": "System Integration",
+        "line": 244
+      },
+      {
+        "type": "button",
+        "label": "Initialize Scan",
+        "line": 364
+      },
+      {
+        "type": "button",
+        "label": "Discard Changes",
+        "line": 374
+      },
+      {
+        "type": "button",
+        "label": "Apply Configuration",
+        "line": 377
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search telemetry...",
+        "inputType": "text",
+        "placeholder": "Search telemetry...",
+        "line": 200
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 267
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 279
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 291
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 306
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 315
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 323
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 345
+      },
+      {
+        "type": "input",
+        "label": "number",
+        "inputType": "number",
+        "line": 352
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 25,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "9fcb216af695499192d34060a834ae8a",
+    "screenTitle": "Greenhouse Ops Data",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Overview",
+        "href": "#",
+        "line": 122
+      },
+      {
+        "type": "link",
+        "label": "Task Board",
+        "href": "#",
+        "line": 126
+      },
+      {
+        "type": "link",
+        "label": "Equipment",
+        "href": "#",
+        "line": 130
+      },
+      {
+        "type": "link",
+        "label": "Maintenance Log",
+        "href": "#",
+        "line": 134
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 140
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 144
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 162
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 165
+      },
+      {
+        "type": "button",
+        "label": "apps",
+        "line": 168
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 253
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 261
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 269
+      },
+      {
+        "type": "button",
+        "label": "Cycle",
+        "line": 275
+      },
+      {
+        "type": "button",
+        "label": "Apply Changes",
+        "line": 283
+      },
+      {
+        "type": "button",
+        "label": "Discard",
+        "line": 286
+      },
+      {
+        "type": "button",
+        "label": "1D",
+        "line": 358
+      },
+      {
+        "type": "button",
+        "label": "1W",
+        "line": 359
+      },
+      {
+        "type": "button",
+        "label": "1M",
+        "line": 360
+      },
+      {
+        "type": "input",
+        "label": "Search equipment, logs...",
+        "inputType": "text",
+        "placeholder": "Search equipment, logs...",
+        "line": 158
+      },
+      {
+        "type": "input",
+        "label": "number",
+        "inputType": "number",
+        "line": 204
+      },
+      {
+        "type": "input",
+        "label": "number",
+        "inputType": "number",
+        "line": 210
+      },
+      {
+        "type": "input",
+        "label": "range",
+        "inputType": "range",
+        "line": 216
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 233
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Overview",
+        "href": "#",
+        "line": 122
+      },
+      {
+        "type": "link",
+        "label": "Task Board",
+        "href": "#",
+        "line": 126
+      },
+      {
+        "type": "link",
+        "label": "Equipment",
+        "href": "#",
+        "line": 130
+      },
+      {
+        "type": "link",
+        "label": "Maintenance Log",
+        "href": "#",
+        "line": 134
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 140
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 144
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 162
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 165
+      },
+      {
+        "type": "button",
+        "label": "apps",
+        "line": 168
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 253
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 261
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 269
+      },
+      {
+        "type": "button",
+        "label": "Cycle",
+        "line": 275
+      },
+      {
+        "type": "button",
+        "label": "Apply Changes",
+        "line": 283
+      },
+      {
+        "type": "button",
+        "label": "Discard",
+        "line": 286
+      },
+      {
+        "type": "button",
+        "label": "1D",
+        "line": 358
+      },
+      {
+        "type": "button",
+        "label": "1W",
+        "line": 359
+      },
+      {
+        "type": "button",
+        "label": "1M",
+        "line": 360
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search equipment, logs...",
+        "inputType": "text",
+        "placeholder": "Search equipment, logs...",
+        "line": 158
+      },
+      {
+        "type": "input",
+        "label": "number",
+        "inputType": "number",
+        "line": 204
+      },
+      {
+        "type": "input",
+        "label": "number",
+        "inputType": "number",
+        "line": 210
+      },
+      {
+        "type": "input",
+        "label": "range",
+        "inputType": "range",
+        "line": 216
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 233
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 23,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "f3a6fa252912428193a1887eeeb7d7a2",
+    "screenTitle": "Task Board",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Overview",
+        "href": "#",
+        "line": 149
+      },
+      {
+        "type": "link",
+        "label": "Task Board",
+        "href": "#",
+        "line": 153
+      },
+      {
+        "type": "link",
+        "label": "Equipment",
+        "href": "#",
+        "line": 157
+      },
+      {
+        "type": "link",
+        "label": "Maintenance Log",
+        "href": "#",
+        "line": 161
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 168
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 172
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 192
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 195
+      },
+      {
+        "type": "button",
+        "label": "apps",
+        "line": 198
+      },
+      {
+        "type": "button",
+        "label": "Board",
+        "line": 214
+      },
+      {
+        "type": "button",
+        "label": "List",
+        "line": 215
+      },
+      {
+        "type": "button",
+        "label": "New Task",
+        "line": 217
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 243
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 268
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 307
+      },
+      {
+        "type": "input",
+        "label": "Search tasks, equipment ID...",
+        "inputType": "text",
+        "placeholder": "Search tasks, equipment ID...",
+        "line": 187
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Overview",
+        "href": "#",
+        "line": 149
+      },
+      {
+        "type": "link",
+        "label": "Task Board",
+        "href": "#",
+        "line": 153
+      },
+      {
+        "type": "link",
+        "label": "Equipment",
+        "href": "#",
+        "line": 157
+      },
+      {
+        "type": "link",
+        "label": "Maintenance Log",
+        "href": "#",
+        "line": 161
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 168
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 172
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 192
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 195
+      },
+      {
+        "type": "button",
+        "label": "apps",
+        "line": 198
+      },
+      {
+        "type": "button",
+        "label": "Board",
+        "line": 214
+      },
+      {
+        "type": "button",
+        "label": "List",
+        "line": 215
+      },
+      {
+        "type": "button",
+        "label": "New Task",
+        "line": 217
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 243
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 268
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 307
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search tasks, equipment ID...",
+        "inputType": "text",
+        "placeholder": "Search tasks, equipment ID...",
+        "line": 187
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 16,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  }
+]
